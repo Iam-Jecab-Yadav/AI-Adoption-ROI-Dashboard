@@ -1,0 +1,2001 @@
+LogID,EmployeeID,Month,Department,AITool,LicenseStatus,MonthlyLicenseCost,DaysActiveInMonth,PromptsGenerated,EstimatedHoursSaved
+LOG_0157,EMP_1001,2025-11,Marketing,ChatGPT Enterprise,Active,25,10,276,14.0
+LOG_1133,EMP_1003,2025-11,Operations,ChatGPT Enterprise,Active,25,10,130,8.5
+LOG_1375,EMP_1004,2025-11,Finance,ChatGPT Enterprise,Active,25,19,51,4.3
+LOG_1957,EMP_1006,2025-11,Operations,Claude for Work,Active,20,9,492,24.8
+LOG_0006,EMP_1015,2025-11,R&D,ChatGPT Enterprise,Active,25,14,237,11.9
+LOG_0907,EMP_1023,2025-11,Marketing,Claude for Work,Active,20,7,201,11.5
+LOG_1597,EMP_1024,2025-11,Operations,MS Copilot,Active,30,10,316,15.8
+LOG_1517,EMP_1033,2025-11,R&D,MS Copilot,Provisioned (Inactive),30,0,2,0.0
+LOG_0266,EMP_1042,2025-11,Operations,Claude for Work,Active,20,17,415,20.4
+LOG_1193,EMP_1045,2025-11,Sales,MS Copilot,Active,30,5,75,2.8
+LOG_0387,EMP_1046,2025-11,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,7,0.0
+LOG_0155,EMP_1047,2025-11,Marketing,ChatGPT Enterprise,Active,25,6,414,19.9
+LOG_1149,EMP_1047,2025-11,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_1358,EMP_1050,2025-11,Operations,MS Copilot,Active,30,17,139,7.3
+LOG_0965,EMP_1051,2025-11,R&D,MS Copilot,Active,30,11,229,11.9
+LOG_1834,EMP_1051,2025-11,R&D,ChatGPT Enterprise,Active,25,5,160,8.0
+LOG_0190,EMP_1055,2025-11,HR,ChatGPT Enterprise,Active,25,19,373,19.8
+LOG_0555,EMP_1064,2025-11,Finance,ChatGPT Enterprise,Active,25,12,92,6.1
+LOG_0806,EMP_1064,2025-11,R&D,ChatGPT Enterprise,Active,25,6,366,17.6
+LOG_0352,EMP_1077,2025-11,IT,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_1521,EMP_1086,2025-11,Finance,ChatGPT Enterprise,Active,25,19,415,21.8
+LOG_1697,EMP_1088,2025-11,IT,Claude for Work,Active,20,16,239,11.7
+LOG_0554,EMP_1089,2025-11,R&D,ChatGPT Enterprise,Active,25,21,190,10.1
+LOG_0174,EMP_1091,2025-11,IT,ChatGPT Enterprise,Active,25,9,378,20.2
+LOG_1162,EMP_1091,2025-11,Sales,Claude for Work,Active,20,9,189,10.8
+LOG_1584,EMP_1093,2025-11,HR,Claude for Work,Active,20,8,386,18.5
+LOG_0627,EMP_1112,2025-11,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_1719,EMP_1114,2025-11,Marketing,Claude for Work,Active,20,5,65,2.5
+LOG_1796,EMP_1116,2025-11,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,0,6,0.0
+LOG_0369,EMP_1118,2025-11,Finance,ChatGPT Enterprise,Active,25,15,100,4.2
+LOG_0749,EMP_1122,2025-11,R&D,MS Copilot,Active,30,20,454,22.3
+LOG_0222,EMP_1125,2025-11,R&D,MS Copilot,Provisioned (Inactive),30,0,6,0.0
+LOG_1449,EMP_1125,2025-11,IT,MS Copilot,Active,30,19,487,25.8
+LOG_0744,EMP_1131,2025-11,IT,MS Copilot,Active,30,19,279,13.2
+LOG_0998,EMP_1133,2025-11,Marketing,MS Copilot,Active,30,17,136,7.5
+LOG_1111,EMP_1133,2025-11,Sales,MS Copilot,Active,30,14,322,16.0
+LOG_1636,EMP_1134,2025-11,R&D,ChatGPT Enterprise,Active,25,19,437,21.7
+LOG_0511,EMP_1135,2025-11,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_1038,EMP_1146,2025-11,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,5,0.0
+LOG_0879,EMP_1148,2025-11,Finance,MS Copilot,Active,30,8,62,4.0
+LOG_0775,EMP_1150,2025-11,IT,ChatGPT Enterprise,Active,25,17,360,17.6
+LOG_0981,EMP_1152,2025-11,IT,MS Copilot,Provisioned (Inactive),30,0,1,0.0
+LOG_0166,EMP_1157,2025-11,Sales,MS Copilot,Active,30,10,371,19.3
+LOG_0777,EMP_1161,2025-11,R&D,MS Copilot,Active,30,20,146,7.3
+LOG_0440,EMP_1162,2025-11,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0464,EMP_1166,2025-11,R&D,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_1971,EMP_1169,2025-11,R&D,ChatGPT Enterprise,Active,25,21,423,21.1
+LOG_0765,EMP_1182,2025-11,Finance,ChatGPT Enterprise,Active,25,6,494,26.3
+LOG_1948,EMP_1183,2025-11,R&D,Claude for Work,Active,20,10,459,23.5
+LOG_0833,EMP_1184,2025-11,Marketing,ChatGPT Enterprise,Active,25,15,202,9.8
+LOG_1407,EMP_1184,2025-11,R&D,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_0703,EMP_1185,2025-11,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_0917,EMP_1188,2025-11,R&D,ChatGPT Enterprise,Active,25,15,110,6.8
+LOG_1536,EMP_1195,2025-11,Sales,Claude for Work,Provisioned (Inactive),20,0,8,0.0
+LOG_1941,EMP_1195,2025-11,IT,MS Copilot,Active,30,8,175,8.9
+LOG_0113,EMP_1199,2025-11,HR,ChatGPT Enterprise,Active,25,12,366,19.8
+LOG_0260,EMP_1199,2025-11,Sales,ChatGPT Enterprise,Active,25,9,114,5.4
+LOG_1032,EMP_1202,2025-11,IT,ChatGPT Enterprise,Active,25,8,476,24.9
+LOG_0715,EMP_1210,2025-11,Sales,ChatGPT Enterprise,Active,25,21,370,19.6
+LOG_0734,EMP_1212,2025-11,Operations,ChatGPT Enterprise,Active,25,18,118,5.1
+LOG_1623,EMP_1218,2025-11,Finance,ChatGPT Enterprise,Active,25,15,251,12.6
+LOG_1968,EMP_1219,2025-11,Marketing,ChatGPT Enterprise,Active,25,19,232,11.5
+LOG_0638,EMP_1223,2025-11,R&D,Claude for Work,Active,20,16,342,16.2
+LOG_0930,EMP_1225,2025-11,IT,MS Copilot,Active,30,19,54,2.6
+LOG_0675,EMP_1230,2025-11,Sales,Claude for Work,Active,20,20,233,12.8
+LOG_0402,EMP_1232,2025-11,R&D,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_0137,EMP_1234,2025-11,IT,MS Copilot,Active,30,21,161,8.5
+LOG_1717,EMP_1242,2025-11,Sales,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_1302,EMP_1248,2025-11,R&D,ChatGPT Enterprise,Active,25,15,255,13.8
+LOG_0632,EMP_1254,2025-11,R&D,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_0864,EMP_1254,2025-11,R&D,Claude for Work,Active,20,17,138,7.6
+LOG_1137,EMP_1257,2025-11,Marketing,ChatGPT Enterprise,Active,25,10,300,14.2
+LOG_1650,EMP_1257,2025-11,R&D,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1727,EMP_1261,2025-11,Marketing,MS Copilot,Active,30,13,172,9.5
+LOG_0196,EMP_1266,2025-11,Sales,ChatGPT Enterprise,Active,25,21,141,7.2
+LOG_1940,EMP_1267,2025-11,R&D,ChatGPT Enterprise,Active,25,8,182,9.5
+LOG_1135,EMP_1271,2025-11,Sales,MS Copilot,Active,30,9,475,23.4
+LOG_1912,EMP_1271,2025-11,Sales,ChatGPT Enterprise,Active,25,17,78,5.9
+LOG_0417,EMP_1282,2025-11,Sales,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_0341,EMP_1283,2025-11,HR,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1913,EMP_1283,2025-11,Finance,Claude for Work,Active,20,20,315,16.7
+LOG_1243,EMP_1288,2025-11,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_0924,EMP_1298,2025-11,R&D,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_1742,EMP_1298,2025-11,Operations,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_1798,EMP_1301,2025-11,Finance,Claude for Work,Active,20,10,137,7.3
+LOG_0068,EMP_1306,2025-11,R&D,Claude for Work,Active,20,7,355,19.4
+LOG_1385,EMP_1312,2025-11,Sales,Claude for Work,Active,20,5,148,7.1
+LOG_0756,EMP_1314,2025-11,R&D,ChatGPT Enterprise,Active,25,12,88,4.0
+LOG_1528,EMP_1314,2025-11,Operations,MS Copilot,Active,30,7,382,20.1
+LOG_0129,EMP_1317,2025-11,Marketing,Claude for Work,Active,20,21,466,23.7
+LOG_1783,EMP_1320,2025-11,IT,Claude for Work,Active,20,20,324,15.6
+LOG_0753,EMP_1323,2025-11,Marketing,Claude for Work,Active,20,10,194,10.2
+LOG_1176,EMP_1324,2025-11,Finance,ChatGPT Enterprise,Active,25,5,252,11.8
+LOG_0726,EMP_1328,2025-11,HR,ChatGPT Enterprise,Active,25,10,62,5.0
+LOG_1739,EMP_1335,2025-11,HR,Claude for Work,Active,20,8,332,17.3
+LOG_1804,EMP_1338,2025-11,Sales,Claude for Work,Active,20,5,254,14.3
+LOG_0963,EMP_1342,2025-11,R&D,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_1826,EMP_1343,2025-11,Sales,MS Copilot,Provisioned (Inactive),30,1,1,0.0
+LOG_1942,EMP_1343,2025-11,Operations,MS Copilot,Active,30,6,492,24.3
+LOG_0099,EMP_1344,2025-11,HR,ChatGPT Enterprise,Active,25,17,236,11.1
+LOG_0618,EMP_1345,2025-11,R&D,Claude for Work,Active,20,6,499,26.1
+LOG_0533,EMP_1353,2025-11,R&D,ChatGPT Enterprise,Active,25,10,264,12.6
+LOG_1806,EMP_1353,2025-11,Sales,MS Copilot,Active,30,17,446,23.3
+LOG_1152,EMP_1359,2025-11,Marketing,Claude for Work,Active,20,5,80,4.0
+LOG_1554,EMP_1360,2025-11,Sales,Claude for Work,Active,20,18,88,3.8
+LOG_1860,EMP_1360,2025-11,R&D,ChatGPT Enterprise,Active,25,14,161,7.2
+LOG_0195,EMP_1362,2025-11,IT,ChatGPT Enterprise,Active,25,20,373,20.0
+LOG_0339,EMP_1362,2025-11,R&D,ChatGPT Enterprise,Active,25,5,362,17.6
+LOG_0561,EMP_1372,2025-11,Marketing,Claude for Work,Active,20,20,466,24.8
+LOG_0798,EMP_1372,2025-11,HR,ChatGPT Enterprise,Active,25,12,195,11.5
+LOG_0816,EMP_1376,2025-11,HR,MS Copilot,Active,30,7,271,13.2
+LOG_1033,EMP_1381,2025-11,R&D,ChatGPT Enterprise,Active,25,13,238,12.6
+LOG_1403,EMP_1401,2025-11,R&D,Claude for Work,Active,20,15,432,21.7
+LOG_0543,EMP_1402,2025-11,IT,MS Copilot,Active,30,9,221,10.4
+LOG_0776,EMP_1405,2025-11,Finance,MS Copilot,Provisioned (Inactive),30,1,9,0.0
+LOG_0859,EMP_1422,2025-11,Finance,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_0978,EMP_1428,2025-11,R&D,MS Copilot,Provisioned (Inactive),30,0,7,0.0
+LOG_0298,EMP_1434,2025-11,IT,ChatGPT Enterprise,Active,25,9,436,21.7
+LOG_1399,EMP_1434,2025-11,R&D,Claude for Work,Active,20,6,111,5.8
+LOG_1835,EMP_1436,2025-11,IT,MS Copilot,Active,30,20,87,5.8
+LOG_1839,EMP_1436,2025-11,Sales,MS Copilot,Active,30,16,442,22.4
+LOG_0179,EMP_1439,2025-11,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_1716,EMP_1442,2025-11,Marketing,Claude for Work,Active,20,7,291,15.6
+LOG_0385,EMP_1455,2025-11,IT,Claude for Work,Active,20,11,474,24.8
+LOG_1542,EMP_1458,2025-11,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_1900,EMP_1459,2025-11,R&D,MS Copilot,Active,30,15,66,3.8
+LOG_0167,EMP_1460,2025-11,Operations,ChatGPT Enterprise,Active,25,21,143,6.7
+LOG_0264,EMP_1464,2025-11,IT,Claude for Work,Suspended,20,0,0,0.0
+LOG_0489,EMP_1466,2025-11,R&D,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_0976,EMP_1467,2025-11,Marketing,Claude for Work,Active,20,6,236,12.0
+LOG_1700,EMP_1470,2025-11,Marketing,ChatGPT Enterprise,Active,25,12,374,19.3
+LOG_1159,EMP_1473,2025-11,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,0,6,0.0
+LOG_1907,EMP_1474,2025-11,Marketing,ChatGPT Enterprise,Active,25,11,50,3.3
+LOG_1954,EMP_1474,2025-11,Sales,Claude for Work,Active,20,15,88,5.4
+LOG_0286,EMP_1475,2025-11,R&D,Claude for Work,Active,20,17,212,10.0
+LOG_0523,EMP_1484,2025-11,IT,MS Copilot,Active,30,16,188,10.9
+LOG_1210,EMP_1485,2025-11,HR,ChatGPT Enterprise,Active,25,14,446,23.4
+LOG_0061,EMP_1488,2025-11,Sales,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1459,EMP_1488,2025-11,R&D,Claude for Work,Active,20,11,489,24.9
+LOG_1361,EMP_1490,2025-11,R&D,ChatGPT Enterprise,Active,25,6,74,5.0
+LOG_1163,EMP_1492,2025-11,Marketing,ChatGPT Enterprise,Active,25,19,107,4.6
+LOG_0968,EMP_1493,2025-11,HR,MS Copilot,Active,30,8,435,22.0
+LOG_0592,EMP_1495,2025-11,IT,Claude for Work,Active,20,7,446,23.2
+LOG_1076,EMP_1497,2025-11,Sales,ChatGPT Enterprise,Active,25,17,95,3.8
+LOG_0486,EMP_1500,2025-11,R&D,ChatGPT Enterprise,Active,25,18,169,10.4
+LOG_1050,EMP_1500,2025-11,IT,MS Copilot,Active,30,21,314,14.8
+LOG_1771,EMP_1002,2025-12,R&D,Claude for Work,Active,20,15,463,22.5
+LOG_1128,EMP_1004,2025-12,R&D,Claude for Work,Active,20,6,131,6.9
+LOG_1246,EMP_1005,2025-12,Sales,ChatGPT Enterprise,Active,25,20,402,19.4
+LOG_1511,EMP_1006,2025-12,IT,MS Copilot,Active,30,5,251,13.3
+LOG_0552,EMP_1007,2025-12,Sales,MS Copilot,Active,30,12,429,21.9
+LOG_1412,EMP_1007,2025-12,Sales,Claude for Work,Active,20,14,462,23.4
+LOG_1411,EMP_1008,2025-12,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,2,0.0
+LOG_1263,EMP_1011,2025-12,HR,MS Copilot,Active,30,8,497,24.7
+LOG_0001,EMP_1012,2025-12,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_1507,EMP_1015,2025-12,R&D,ChatGPT Enterprise,Active,25,19,255,12.4
+LOG_1056,EMP_1016,2025-12,Sales,MS Copilot,Active,30,7,94,5.4
+LOG_0740,EMP_1019,2025-12,Sales,MS Copilot,Active,30,9,131,7.7
+LOG_0681,EMP_1020,2025-12,R&D,Claude for Work,Active,20,11,130,6.0
+LOG_1972,EMP_1020,2025-12,IT,ChatGPT Enterprise,Active,25,20,316,16.9
+LOG_1520,EMP_1021,2025-12,IT,ChatGPT Enterprise,Active,25,12,83,4.7
+LOG_1656,EMP_1021,2025-12,Marketing,MS Copilot,Suspended,30,0,0,0.0
+LOG_0769,EMP_1022,2025-12,R&D,ChatGPT Enterprise,Active,25,11,110,5.9
+LOG_1479,EMP_1022,2025-12,HR,ChatGPT Enterprise,Active,25,6,172,9.8
+LOG_0024,EMP_1023,2025-12,IT,Claude for Work,Active,20,19,180,10.3
+LOG_0860,EMP_1023,2025-12,Sales,MS Copilot,Active,30,6,80,3.9
+LOG_0107,EMP_1025,2025-12,IT,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_0121,EMP_1025,2025-12,Operations,ChatGPT Enterprise,Active,25,10,457,23.7
+LOG_1620,EMP_1025,2025-12,R&D,MS Copilot,Active,30,19,56,3.2
+LOG_1367,EMP_1026,2025-12,IT,Claude for Work,Active,20,18,360,17.5
+LOG_1615,EMP_1027,2025-12,IT,ChatGPT Enterprise,Active,25,5,105,6.1
+LOG_1622,EMP_1027,2025-12,Marketing,ChatGPT Enterprise,Active,25,12,494,25.3
+LOG_0123,EMP_1029,2025-12,R&D,Claude for Work,Active,20,8,241,12.4
+LOG_1020,EMP_1031,2025-12,Marketing,Claude for Work,Active,20,15,408,20.8
+LOG_0836,EMP_1033,2025-12,HR,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_0377,EMP_1036,2025-12,HR,ChatGPT Enterprise,Active,25,13,320,16.8
+LOG_0449,EMP_1038,2025-12,IT,Claude for Work,Active,20,11,317,17.6
+LOG_0651,EMP_1039,2025-12,Operations,ChatGPT Enterprise,Active,25,15,458,24.8
+LOG_0707,EMP_1039,2025-12,Marketing,MS Copilot,Suspended,30,0,0,0.0
+LOG_0793,EMP_1040,2025-12,Finance,ChatGPT Enterprise,Active,25,7,256,14.5
+LOG_1183,EMP_1042,2025-12,Finance,MS Copilot,Active,30,8,387,19.9
+LOG_1661,EMP_1044,2025-12,Marketing,Claude for Work,Active,20,8,404,21.8
+LOG_0584,EMP_1046,2025-12,Sales,ChatGPT Enterprise,Active,25,19,294,14.6
+LOG_1187,EMP_1046,2025-12,R&D,ChatGPT Enterprise,Active,25,7,412,22.0
+LOG_1503,EMP_1046,2025-12,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_0016,EMP_1047,2025-12,HR,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1838,EMP_1048,2025-12,Operations,Claude for Work,Active,20,12,233,12.3
+LOG_1380,EMP_1052,2025-12,Sales,Claude for Work,Active,20,9,230,12.1
+LOG_1431,EMP_1061,2025-12,R&D,Claude for Work,Active,20,15,363,17.8
+LOG_1799,EMP_1063,2025-12,Sales,Claude for Work,Active,20,7,498,26.8
+LOG_0569,EMP_1064,2025-12,Sales,MS Copilot,Active,30,6,142,6.3
+LOG_0840,EMP_1064,2025-12,Sales,Claude for Work,Active,20,8,242,11.6
+LOG_0075,EMP_1065,2025-12,Operations,Claude for Work,Active,20,21,169,8.3
+LOG_0549,EMP_1066,2025-12,Sales,ChatGPT Enterprise,Active,25,17,116,6.8
+LOG_1849,EMP_1067,2025-12,Finance,MS Copilot,Active,30,17,337,17.5
+LOG_1209,EMP_1069,2025-12,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_0246,EMP_1070,2025-12,IT,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_0609,EMP_1072,2025-12,Marketing,ChatGPT Enterprise,Active,25,19,212,12.6
+LOG_0050,EMP_1078,2025-12,R&D,MS Copilot,Active,30,20,180,10.6
+LOG_1493,EMP_1079,2025-12,R&D,Claude for Work,Active,20,11,456,24.5
+LOG_0366,EMP_1080,2025-12,Sales,Claude for Work,Active,20,20,342,16.8
+LOG_0617,EMP_1080,2025-12,Finance,MS Copilot,Active,30,21,424,22.7
+LOG_0869,EMP_1080,2025-12,R&D,Claude for Work,Active,20,8,236,13.1
+LOG_1499,EMP_1080,2025-12,Sales,MS Copilot,Active,30,18,102,4.5
+LOG_0848,EMP_1082,2025-12,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0712,EMP_1083,2025-12,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_0112,EMP_1084,2025-12,R&D,ChatGPT Enterprise,Active,25,7,222,10.1
+LOG_1203,EMP_1085,2025-12,IT,MS Copilot,Active,30,15,406,21.6
+LOG_0469,EMP_1089,2025-12,R&D,MS Copilot,Active,30,6,207,11.8
+LOG_1047,EMP_1091,2025-12,R&D,ChatGPT Enterprise,Active,25,8,418,21.4
+LOG_1451,EMP_1091,2025-12,HR,ChatGPT Enterprise,Active,25,20,421,21.3
+LOG_1291,EMP_1093,2025-12,Finance,ChatGPT Enterprise,Active,25,13,245,12.9
+LOG_1190,EMP_1095,2025-12,Sales,MS Copilot,Active,30,5,98,4.0
+LOG_0905,EMP_1101,2025-12,R&D,ChatGPT Enterprise,Active,25,18,286,14.6
+LOG_0501,EMP_1102,2025-12,Marketing,ChatGPT Enterprise,Active,25,11,326,15.8
+LOG_0831,EMP_1102,2025-12,Finance,MS Copilot,Active,30,7,52,3.5
+LOG_1765,EMP_1102,2025-12,Sales,MS Copilot,Active,30,5,137,8.7
+LOG_0040,EMP_1108,2025-12,Sales,ChatGPT Enterprise,Active,25,21,304,16.6
+LOG_1797,EMP_1108,2025-12,Sales,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_0418,EMP_1115,2025-12,Sales,ChatGPT Enterprise,Active,25,5,309,16.3
+LOG_1447,EMP_1116,2025-12,Sales,Claude for Work,Active,20,9,62,2.7
+LOG_0473,EMP_1118,2025-12,R&D,Claude for Work,Active,20,21,300,16.4
+LOG_1560,EMP_1119,2025-12,Operations,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_0457,EMP_1120,2025-12,Marketing,Claude for Work,Active,20,14,235,10.8
+LOG_0525,EMP_1120,2025-12,IT,MS Copilot,Active,30,11,250,13.5
+LOG_0655,EMP_1120,2025-12,R&D,Claude for Work,Active,20,5,104,5.8
+LOG_0483,EMP_1121,2025-12,Sales,ChatGPT Enterprise,Active,25,18,365,17.6
+LOG_1589,EMP_1121,2025-12,IT,Claude for Work,Active,20,7,97,6.6
+LOG_1290,EMP_1122,2025-12,Sales,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0647,EMP_1124,2025-12,Sales,ChatGPT Enterprise,Active,25,21,167,9.7
+LOG_0044,EMP_1126,2025-12,R&D,ChatGPT Enterprise,Active,25,7,196,9.8
+LOG_1546,EMP_1126,2025-12,Marketing,MS Copilot,Active,30,16,450,21.9
+LOG_0102,EMP_1127,2025-12,IT,ChatGPT Enterprise,Active,25,9,148,8.2
+LOG_0354,EMP_1127,2025-12,IT,ChatGPT Enterprise,Active,25,20,191,9.7
+LOG_1396,EMP_1127,2025-12,R&D,Claude for Work,Active,20,9,57,3.4
+LOG_0504,EMP_1131,2025-12,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,1,0.0
+LOG_0656,EMP_1131,2025-12,R&D,MS Copilot,Active,30,20,257,12.7
+LOG_0077,EMP_1135,2025-12,R&D,Claude for Work,Active,20,5,107,7.1
+LOG_0877,EMP_1136,2025-12,R&D,ChatGPT Enterprise,Active,25,21,364,19.7
+LOG_1201,EMP_1137,2025-12,IT,MS Copilot,Active,30,18,183,9.6
+LOG_0340,EMP_1140,2025-12,Sales,Claude for Work,Active,20,9,224,12.2
+LOG_0428,EMP_1141,2025-12,HR,MS Copilot,Provisioned (Inactive),30,0,0,0.0
+LOG_1055,EMP_1141,2025-12,HR,ChatGPT Enterprise,Active,25,12,57,4.4
+LOG_1335,EMP_1141,2025-12,Sales,ChatGPT Enterprise,Active,25,17,460,22.7
+LOG_1419,EMP_1142,2025-12,Finance,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_1532,EMP_1143,2025-12,Sales,MS Copilot,Provisioned (Inactive),30,1,9,0.0
+LOG_1817,EMP_1144,2025-12,Sales,Claude for Work,Active,20,15,466,24.8
+LOG_0624,EMP_1145,2025-12,Finance,ChatGPT Enterprise,Active,25,18,227,12.5
+LOG_1710,EMP_1145,2025-12,HR,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_0755,EMP_1149,2025-12,HR,Claude for Work,Active,20,21,92,5.5
+LOG_0322,EMP_1150,2025-12,IT,MS Copilot,Active,30,13,108,6.4
+LOG_1215,EMP_1153,2025-12,R&D,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_1262,EMP_1153,2025-12,R&D,ChatGPT Enterprise,Active,25,21,429,21.5
+LOG_1686,EMP_1153,2025-12,Finance,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_0697,EMP_1158,2025-12,R&D,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_0416,EMP_1159,2025-12,Sales,MS Copilot,Active,30,13,132,6.1
+LOG_1694,EMP_1159,2025-12,Marketing,MS Copilot,Active,30,13,190,10.3
+LOG_0580,EMP_1160,2025-12,Finance,ChatGPT Enterprise,Active,25,20,165,9.0
+LOG_0872,EMP_1160,2025-12,Operations,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_1767,EMP_1161,2025-12,Marketing,ChatGPT Enterprise,Active,25,16,351,18.3
+LOG_0911,EMP_1167,2025-12,R&D,Claude for Work,Active,20,7,427,22.2
+LOG_0688,EMP_1168,2025-12,Marketing,ChatGPT Enterprise,Active,25,7,148,9.3
+LOG_0987,EMP_1169,2025-12,IT,MS Copilot,Provisioned (Inactive),30,0,8,0.0
+LOG_1588,EMP_1169,2025-12,Sales,ChatGPT Enterprise,Active,25,18,201,11.1
+LOG_0692,EMP_1170,2025-12,Sales,Claude for Work,Provisioned (Inactive),20,0,8,0.0
+LOG_1571,EMP_1172,2025-12,IT,Claude for Work,Active,20,11,64,3.8
+LOG_1608,EMP_1175,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_1793,EMP_1175,2025-12,HR,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_0623,EMP_1176,2025-12,Marketing,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_1253,EMP_1176,2025-12,Operations,Claude for Work,Active,20,8,330,16.7
+LOG_0956,EMP_1177,2025-12,Operations,ChatGPT Enterprise,Active,25,21,497,24.7
+LOG_1257,EMP_1178,2025-12,Sales,Claude for Work,Active,20,14,50,2.0
+LOG_1285,EMP_1178,2025-12,Marketing,Claude for Work,Active,20,17,136,8.2
+LOG_1981,EMP_1178,2025-12,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_1525,EMP_1181,2025-12,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,0,0.0
+LOG_0017,EMP_1183,2025-12,Finance,ChatGPT Enterprise,Active,25,19,102,5.9
+LOG_0670,EMP_1188,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_1444,EMP_1188,2025-12,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_0029,EMP_1189,2025-12,R&D,ChatGPT Enterprise,Active,25,6,219,12.4
+LOG_1843,EMP_1190,2025-12,Sales,Claude for Work,Active,20,20,90,4.8
+LOG_0066,EMP_1191,2025-12,R&D,MS Copilot,Active,30,6,176,9.4
+LOG_1144,EMP_1191,2025-12,IT,ChatGPT Enterprise,Active,25,6,363,17.3
+LOG_1569,EMP_1191,2025-12,R&D,ChatGPT Enterprise,Active,25,9,472,23.2
+LOG_0027,EMP_1194,2025-12,IT,MS Copilot,Active,30,8,271,13.0
+LOG_1184,EMP_1194,2025-12,IT,ChatGPT Enterprise,Active,25,16,314,15.6
+LOG_1382,EMP_1195,2025-12,R&D,ChatGPT Enterprise,Active,25,16,152,6.7
+LOG_1786,EMP_1196,2025-12,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_0526,EMP_1198,2025-12,Operations,Claude for Work,Active,20,7,53,4.2
+LOG_1086,EMP_1198,2025-12,Sales,Claude for Work,Active,20,21,421,21.3
+LOG_1408,EMP_1198,2025-12,IT,ChatGPT Enterprise,Active,25,16,327,16.2
+LOG_1917,EMP_1198,2025-12,Finance,MS Copilot,Active,30,6,144,8.7
+LOG_0649,EMP_1202,2025-12,Operations,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_0637,EMP_1203,2025-12,R&D,ChatGPT Enterprise,Active,25,8,480,25.8
+LOG_0643,EMP_1207,2025-12,IT,ChatGPT Enterprise,Active,25,5,149,8.5
+LOG_1005,EMP_1207,2025-12,R&D,ChatGPT Enterprise,Active,25,5,261,12.5
+LOG_0110,EMP_1208,2025-12,R&D,MS Copilot,Active,30,21,376,20.8
+LOG_0969,EMP_1208,2025-12,IT,Claude for Work,Active,20,8,79,4.1
+LOG_0448,EMP_1209,2025-12,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_1924,EMP_1211,2025-12,R&D,MS Copilot,Active,30,14,318,17.3
+LOG_0249,EMP_1212,2025-12,Sales,MS Copilot,Active,30,21,456,23.5
+LOG_1667,EMP_1212,2025-12,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_1851,EMP_1213,2025-12,HR,MS Copilot,Active,30,5,180,8.5
+LOG_1533,EMP_1214,2025-12,HR,ChatGPT Enterprise,Active,25,17,382,20.1
+LOG_1815,EMP_1214,2025-12,Marketing,Claude for Work,Active,20,7,275,14.5
+LOG_0104,EMP_1216,2025-12,Operations,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0165,EMP_1220,2025-12,Sales,Claude for Work,Active,20,13,296,14.0
+LOG_0893,EMP_1220,2025-12,Sales,MS Copilot,Active,30,21,465,23.9
+LOG_0585,EMP_1221,2025-12,Operations,MS Copilot,Active,30,14,173,8.6
+LOG_0845,EMP_1221,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1866,EMP_1221,2025-12,R&D,Claude for Work,Active,20,10,294,16.4
+LOG_0301,EMP_1222,2025-12,Sales,ChatGPT Enterprise,Active,25,12,128,6.8
+LOG_1322,EMP_1224,2025-12,HR,ChatGPT Enterprise,Active,25,20,177,8.7
+LOG_1360,EMP_1225,2025-12,IT,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_1386,EMP_1225,2025-12,Sales,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_0106,EMP_1226,2025-12,Marketing,MS Copilot,Suspended,30,0,0,0.0
+LOG_0478,EMP_1226,2025-12,Marketing,MS Copilot,Active,30,17,247,12.9
+LOG_1234,EMP_1229,2025-12,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_1494,EMP_1230,2025-12,HR,MS Copilot,Active,30,14,333,17.1
+LOG_0559,EMP_1231,2025-12,HR,Claude for Work,Active,20,15,382,20.9
+LOG_0823,EMP_1231,2025-12,Sales,MS Copilot,Active,30,10,266,15.0
+LOG_0512,EMP_1232,2025-12,HR,Claude for Work,Active,20,12,150,8.7
+LOG_1428,EMP_1232,2025-12,Operations,ChatGPT Enterprise,Active,25,9,372,18.3
+LOG_0939,EMP_1235,2025-12,R&D,ChatGPT Enterprise,Active,25,15,208,12.3
+LOG_1879,EMP_1235,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_1004,EMP_1238,2025-12,Finance,Claude for Work,Active,20,6,478,25.9
+LOG_0506,EMP_1239,2025-12,HR,ChatGPT Enterprise,Active,25,15,452,22.9
+LOG_0396,EMP_1240,2025-12,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,0,6,0.0
+LOG_0665,EMP_1240,2025-12,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_1761,EMP_1241,2025-12,Finance,Claude for Work,Active,20,18,469,23.6
+LOG_0279,EMP_1242,2025-12,HR,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0557,EMP_1243,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,0,7,0.0
+LOG_0564,EMP_1245,2025-12,IT,MS Copilot,Active,30,6,373,18.8
+LOG_1856,EMP_1247,2025-12,Finance,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_0443,EMP_1253,2025-12,HR,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_1433,EMP_1254,2025-12,Sales,MS Copilot,Active,30,6,201,9.1
+LOG_1818,EMP_1254,2025-12,Marketing,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1882,EMP_1254,2025-12,Sales,ChatGPT Enterprise,Active,25,9,474,24.7
+LOG_1153,EMP_1255,2025-12,Marketing,MS Copilot,Suspended,30,0,0,0.0
+LOG_1443,EMP_1255,2025-12,Marketing,ChatGPT Enterprise,Active,25,6,408,21.2
+LOG_1171,EMP_1256,2025-12,IT,Claude for Work,Active,20,11,139,7.7
+LOG_0444,EMP_1257,2025-12,Sales,MS Copilot,Active,30,6,423,21.6
+LOG_1065,EMP_1257,2025-12,Sales,MS Copilot,Active,30,18,298,14.2
+LOG_0680,EMP_1258,2025-12,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_0708,EMP_1259,2025-12,R&D,ChatGPT Enterprise,Active,25,19,218,12.4
+LOG_0048,EMP_1260,2025-12,HR,MS Copilot,Active,30,5,353,19.5
+LOG_1693,EMP_1263,2025-12,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_1735,EMP_1264,2025-12,Finance,MS Copilot,Active,30,9,356,18.2
+LOG_0759,EMP_1268,2025-12,R&D,Claude for Work,Active,20,5,380,19.8
+LOG_0925,EMP_1268,2025-12,HR,ChatGPT Enterprise,Active,25,12,239,13.4
+LOG_1017,EMP_1269,2025-12,R&D,Claude for Work,Active,20,15,343,17.7
+LOG_1384,EMP_1271,2025-12,Sales,MS Copilot,Active,30,21,150,7.1
+LOG_1036,EMP_1277,2025-12,R&D,Claude for Work,Active,20,19,300,15.3
+LOG_0163,EMP_1279,2025-12,IT,Claude for Work,Active,20,17,278,15.7
+LOG_0745,EMP_1280,2025-12,R&D,MS Copilot,Active,30,7,416,21.5
+LOG_1610,EMP_1280,2025-12,Finance,Claude for Work,Active,20,20,329,17.0
+LOG_1808,EMP_1280,2025-12,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,5,0.0
+LOG_0826,EMP_1281,2025-12,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_1030,EMP_1286,2025-12,Operations,Claude for Work,Active,20,14,490,25.3
+LOG_1084,EMP_1287,2025-12,R&D,ChatGPT Enterprise,Active,25,10,380,18.9
+LOG_0280,EMP_1288,2025-12,Sales,Claude for Work,Active,20,17,412,20.3
+LOG_1670,EMP_1288,2025-12,Finance,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_1308,EMP_1289,2025-12,HR,MS Copilot,Active,30,10,94,5.9
+LOG_1668,EMP_1290,2025-12,Sales,MS Copilot,Active,30,7,102,5.0
+LOG_1328,EMP_1291,2025-12,IT,MS Copilot,Active,30,19,301,14.2
+LOG_0812,EMP_1293,2025-12,Sales,ChatGPT Enterprise,Active,25,17,316,15.6
+LOG_1294,EMP_1294,2025-12,R&D,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_0594,EMP_1295,2025-12,IT,ChatGPT Enterprise,Active,25,9,390,18.9
+LOG_1340,EMP_1295,2025-12,Sales,ChatGPT Enterprise,Active,25,11,272,13.6
+LOG_1482,EMP_1297,2025-12,HR,Claude for Work,Active,20,18,489,24.0
+LOG_1515,EMP_1298,2025-12,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_1970,EMP_1299,2025-12,HR,MS Copilot,Active,30,14,336,18.4
+LOG_1566,EMP_1300,2025-12,R&D,MS Copilot,Active,30,11,176,9.4
+LOG_0005,EMP_1302,2025-12,R&D,Claude for Work,Active,20,5,363,18.7
+LOG_1373,EMP_1303,2025-12,R&D,MS Copilot,Active,30,14,227,12.0
+LOG_0125,EMP_1304,2025-12,Sales,MS Copilot,Active,30,10,131,6.8
+LOG_0696,EMP_1304,2025-12,R&D,ChatGPT Enterprise,Active,25,19,376,20.3
+LOG_1059,EMP_1304,2025-12,Finance,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_0711,EMP_1305,2025-12,R&D,Claude for Work,Active,20,12,290,14.6
+LOG_0657,EMP_1308,2025-12,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_0910,EMP_1310,2025-12,Marketing,ChatGPT Enterprise,Active,25,20,232,10.9
+LOG_1614,EMP_1310,2025-12,Marketing,Claude for Work,Active,20,19,91,6.0
+LOG_0992,EMP_1312,2025-12,IT,MS Copilot,Active,30,14,159,7.2
+LOG_1775,EMP_1314,2025-12,Marketing,MS Copilot,Active,30,5,477,24.5
+LOG_0961,EMP_1315,2025-12,R&D,MS Copilot,Active,30,12,429,21.7
+LOG_1326,EMP_1315,2025-12,HR,ChatGPT Enterprise,Active,25,20,458,23.6
+LOG_1949,EMP_1315,2025-12,Operations,ChatGPT Enterprise,Active,25,5,357,19.3
+LOG_1130,EMP_1316,2025-12,R&D,ChatGPT Enterprise,Active,25,18,138,7.7
+LOG_0263,EMP_1318,2025-12,R&D,ChatGPT Enterprise,Active,25,9,110,5.3
+LOG_1074,EMP_1320,2025-12,Sales,Claude for Work,Active,20,20,343,17.4
+LOG_0158,EMP_1326,2025-12,Sales,ChatGPT Enterprise,Active,25,14,88,4.4
+LOG_0671,EMP_1330,2025-12,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_0701,EMP_1330,2025-12,Sales,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_1242,EMP_1331,2025-12,HR,ChatGPT Enterprise,Active,25,21,268,14.9
+LOG_1046,EMP_1334,2025-12,Marketing,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_0216,EMP_1337,2025-12,IT,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_0551,EMP_1338,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_1070,EMP_1338,2025-12,IT,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0699,EMP_1343,2025-12,R&D,ChatGPT Enterprise,Active,25,18,461,24.0
+LOG_0801,EMP_1343,2025-12,Operations,MS Copilot,Active,30,17,94,6.7
+LOG_0516,EMP_1345,2025-12,Finance,ChatGPT Enterprise,Active,25,9,74,3.0
+LOG_0810,EMP_1347,2025-12,Finance,Claude for Work,Active,20,21,449,23.7
+LOG_0967,EMP_1348,2025-12,Sales,ChatGPT Enterprise,Active,25,9,76,5.5
+LOG_1704,EMP_1348,2025-12,R&D,Claude for Work,Active,20,6,332,18.4
+LOG_1657,EMP_1349,2025-12,IT,ChatGPT Enterprise,Active,25,14,218,10.5
+LOG_0536,EMP_1351,2025-12,IT,ChatGPT Enterprise,Active,25,19,447,22.0
+LOG_0013,EMP_1357,2025-12,Sales,MS Copilot,Suspended,30,0,0,0.0
+LOG_1336,EMP_1359,2025-12,R&D,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_1432,EMP_1359,2025-12,R&D,MS Copilot,Active,30,14,348,17.5
+LOG_0248,EMP_1361,2025-12,Operations,Claude for Work,Active,20,13,414,21.7
+LOG_0935,EMP_1361,2025-12,IT,Claude for Work,Active,20,15,99,4.3
+LOG_1575,EMP_1362,2025-12,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,0,6,0.0
+LOG_0828,EMP_1364,2025-12,Sales,ChatGPT Enterprise,Active,25,15,463,23.1
+LOG_1478,EMP_1364,2025-12,IT,MS Copilot,Active,30,10,328,17.9
+LOG_0908,EMP_1365,2025-12,Marketing,MS Copilot,Active,30,19,212,10.2
+LOG_0774,EMP_1366,2025-12,Finance,MS Copilot,Active,30,16,493,25.0
+LOG_0330,EMP_1369,2025-12,R&D,MS Copilot,Active,30,7,286,14.7
+LOG_0714,EMP_1369,2025-12,R&D,Claude for Work,Provisioned (Inactive),20,0,8,0.0
+LOG_0093,EMP_1370,2025-12,Sales,Claude for Work,Active,20,17,124,7.8
+LOG_1830,EMP_1370,2025-12,HR,Claude for Work,Active,20,12,257,14.0
+LOG_0073,EMP_1374,2025-12,R&D,MS Copilot,Active,30,8,311,14.7
+LOG_1348,EMP_1374,2025-12,R&D,MS Copilot,Active,30,19,172,7.9
+LOG_1916,EMP_1374,2025-12,Operations,Claude for Work,Active,20,19,416,20.0
+LOG_0003,EMP_1377,2025-12,Sales,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_0159,EMP_1379,2025-12,R&D,ChatGPT Enterprise,Active,25,16,74,5.4
+LOG_0120,EMP_1382,2025-12,IT,Claude for Work,Active,20,20,490,26.2
+LOG_0611,EMP_1382,2025-12,Sales,MS Copilot,Active,30,9,50,1.7
+LOG_1098,EMP_1382,2025-12,Operations,MS Copilot,Active,30,13,57,3.8
+LOG_1436,EMP_1383,2025-12,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_1874,EMP_1384,2025-12,Operations,MS Copilot,Active,30,17,352,17.6
+LOG_1391,EMP_1385,2025-12,R&D,MS Copilot,Active,30,18,458,22.7
+LOG_1639,EMP_1385,2025-12,R&D,MS Copilot,Active,30,20,320,15.9
+LOG_0049,EMP_1386,2025-12,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_0507,EMP_1386,2025-12,Sales,MS Copilot,Active,30,12,457,22.9
+LOG_1935,EMP_1389,2025-12,R&D,Claude for Work,Active,20,14,298,14.2
+LOG_0630,EMP_1391,2025-12,Marketing,MS Copilot,Active,30,12,474,23.7
+LOG_1548,EMP_1391,2025-12,Marketing,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_1240,EMP_1393,2025-12,Sales,MS Copilot,Active,30,8,60,4.1
+LOG_1437,EMP_1394,2025-12,Sales,ChatGPT Enterprise,Active,25,14,428,21.6
+LOG_1181,EMP_1395,2025-12,R&D,ChatGPT Enterprise,Active,25,14,414,22.3
+LOG_1567,EMP_1396,2025-12,Operations,Claude for Work,Active,20,11,427,22.9
+LOG_0747,EMP_1397,2025-12,HR,ChatGPT Enterprise,Active,25,10,282,14.7
+LOG_0229,EMP_1398,2025-12,Operations,MS Copilot,Active,30,9,124,7.7
+LOG_0284,EMP_1398,2025-12,Sales,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_1829,EMP_1399,2025-12,Marketing,MS Copilot,Active,30,13,58,2.3
+LOG_1170,EMP_1404,2025-12,Operations,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_0051,EMP_1405,2025-12,R&D,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_0378,EMP_1405,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1886,EMP_1405,2025-12,IT,MS Copilot,Active,30,21,275,14.0
+LOG_0783,EMP_1409,2025-12,R&D,ChatGPT Enterprise,Active,25,21,175,8.2
+LOG_1605,EMP_1409,2025-12,R&D,ChatGPT Enterprise,Active,25,14,182,9.0
+LOG_1083,EMP_1412,2025-12,R&D,Claude for Work,Active,20,21,77,4.4
+LOG_1736,EMP_1412,2025-12,R&D,MS Copilot,Active,30,19,408,21.0
+LOG_1543,EMP_1414,2025-12,R&D,ChatGPT Enterprise,Active,25,20,185,9.6
+LOG_0881,EMP_1416,2025-12,HR,MS Copilot,Active,30,21,457,23.3
+LOG_0724,EMP_1418,2025-12,Operations,ChatGPT Enterprise,Active,25,8,265,14.4
+LOG_0219,EMP_1419,2025-12,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,9,0.0
+LOG_0349,EMP_1420,2025-12,R&D,ChatGPT Enterprise,Active,25,5,313,15.1
+LOG_0927,EMP_1420,2025-12,HR,ChatGPT Enterprise,Provisioned (Inactive),25,1,7,0.0
+LOG_1591,EMP_1420,2025-12,R&D,Claude for Work,Active,20,15,234,12.3
+LOG_1788,EMP_1421,2025-12,HR,MS Copilot,Active,30,15,485,24.1
+LOG_1602,EMP_1424,2025-12,Finance,ChatGPT Enterprise,Active,25,19,158,9.6
+LOG_0731,EMP_1425,2025-12,Finance,Claude for Work,Suspended,20,0,0,0.0
+LOG_0771,EMP_1425,2025-12,Sales,Claude for Work,Active,20,10,87,3.7
+LOG_0846,EMP_1425,2025-12,Sales,Claude for Work,Active,20,12,78,4.2
+LOG_1256,EMP_1425,2025-12,HR,MS Copilot,Active,30,19,77,3.5
+LOG_1659,EMP_1427,2025-12,R&D,Claude for Work,Active,20,6,364,18.5
+LOG_1827,EMP_1427,2025-12,R&D,MS Copilot,Active,30,18,82,5.3
+LOG_1945,EMP_1429,2025-12,IT,ChatGPT Enterprise,Active,25,21,493,24.3
+LOG_0262,EMP_1430,2025-12,Sales,ChatGPT Enterprise,Active,25,18,122,5.4
+LOG_0804,EMP_1434,2025-12,R&D,MS Copilot,Active,30,15,171,8.6
+LOG_0124,EMP_1435,2025-12,Sales,Claude for Work,Active,20,17,269,13.3
+LOG_0985,EMP_1435,2025-12,R&D,ChatGPT Enterprise,Active,25,12,274,14.6
+LOG_0452,EMP_1436,2025-12,HR,Claude for Work,Suspended,20,0,0,0.0
+LOG_0026,EMP_1437,2025-12,Marketing,ChatGPT Enterprise,Active,25,17,228,10.5
+LOG_0344,EMP_1446,2025-12,IT,ChatGPT Enterprise,Active,25,9,294,14.0
+LOG_0188,EMP_1449,2025-12,Marketing,MS Copilot,Active,30,14,402,19.4
+LOG_1460,EMP_1449,2025-12,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0141,EMP_1450,2025-12,Marketing,ChatGPT Enterprise,Active,25,5,384,19.4
+LOG_1599,EMP_1452,2025-12,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,7,0.0
+LOG_0530,EMP_1453,2025-12,IT,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1857,EMP_1454,2025-12,Marketing,ChatGPT Enterprise,Active,25,18,140,7.7
+LOG_0567,EMP_1460,2025-12,IT,ChatGPT Enterprise,Active,25,6,356,18.6
+LOG_0089,EMP_1463,2025-12,IT,MS Copilot,Provisioned (Inactive),30,1,9,0.0
+LOG_1519,EMP_1463,2025-12,Marketing,MS Copilot,Active,30,7,98,4.4
+LOG_1831,EMP_1463,2025-12,HR,Claude for Work,Active,20,10,346,18.8
+LOG_0973,EMP_1464,2025-12,Sales,Claude for Work,Active,20,9,327,17.4
+LOG_0376,EMP_1465,2025-12,Sales,Claude for Work,Active,20,17,424,22.1
+LOG_0499,EMP_1465,2025-12,Marketing,MS Copilot,Active,30,19,473,23.0
+LOG_1019,EMP_1469,2025-12,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,0,3,0.0
+LOG_1139,EMP_1470,2025-12,Sales,MS Copilot,Active,30,15,108,6.3
+LOG_1388,EMP_1470,2025-12,IT,Claude for Work,Active,20,16,404,20.9
+LOG_1427,EMP_1473,2025-12,IT,MS Copilot,Active,30,21,452,21.9
+LOG_0109,EMP_1474,2025-12,Marketing,MS Copilot,Active,30,9,471,25.5
+LOG_0412,EMP_1474,2025-12,Sales,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_1265,EMP_1476,2025-12,Finance,Claude for Work,Suspended,20,0,0,0.0
+LOG_1904,EMP_1476,2025-12,Operations,MS Copilot,Active,30,7,146,7.0
+LOG_1037,EMP_1478,2025-12,IT,MS Copilot,Active,30,20,479,25.2
+LOG_1587,EMP_1479,2025-12,Marketing,Claude for Work,Active,20,18,162,8.5
+LOG_0148,EMP_1480,2025-12,Finance,Claude for Work,Active,20,9,141,7.1
+LOG_1850,EMP_1482,2025-12,Finance,Claude for Work,Active,20,8,203,12.0
+LOG_0162,EMP_1483,2025-12,R&D,MS Copilot,Active,30,13,150,7.6
+LOG_0732,EMP_1484,2025-12,IT,ChatGPT Enterprise,Active,25,12,173,8.2
+LOG_0362,EMP_1485,2025-12,R&D,Claude for Work,Active,20,15,404,19.7
+LOG_1654,EMP_1485,2025-12,IT,ChatGPT Enterprise,Active,25,19,417,21.0
+LOG_1795,EMP_1485,2025-12,HR,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_1999,EMP_1485,2025-12,R&D,Claude for Work,Active,20,20,464,24.6
+LOG_1653,EMP_1486,2025-12,Operations,MS Copilot,Active,30,14,296,15.1
+LOG_0760,EMP_1488,2025-12,R&D,ChatGPT Enterprise,Active,25,10,176,10.3
+LOG_0678,EMP_1490,2025-12,Marketing,Claude for Work,Active,20,21,156,8.0
+LOG_1334,EMP_1492,2025-12,R&D,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_1911,EMP_1493,2025-12,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_0404,EMP_1496,2025-12,IT,ChatGPT Enterprise,Active,25,16,288,14.6
+LOG_2000,EMP_1497,2025-12,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_0902,EMP_1499,2025-12,Sales,MS Copilot,Active,30,5,475,23.8
+LOG_0074,EMP_1500,2025-12,HR,ChatGPT Enterprise,Active,25,12,357,17.2
+LOG_0087,EMP_1003,2026-01,Finance,Claude for Work,Active,20,16,227,12.1
+LOG_0989,EMP_1007,2026-01,HR,ChatGPT Enterprise,Active,25,6,225,10.3
+LOG_1782,EMP_1009,2026-01,R&D,Claude for Work,Active,20,20,175,9.5
+LOG_1561,EMP_1010,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1606,EMP_1010,2026-01,IT,MS Copilot,Active,30,6,262,14.3
+LOG_0182,EMP_1012,2026-01,R&D,MS Copilot,Active,30,10,402,21.3
+LOG_1994,EMP_1012,2026-01,IT,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_0604,EMP_1014,2026-01,Sales,Claude for Work,Active,20,21,418,20.8
+LOG_0928,EMP_1016,2026-01,Finance,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_1699,EMP_1016,2026-01,IT,MS Copilot,Active,30,7,165,9.6
+LOG_1413,EMP_1020,2026-01,Marketing,ChatGPT Enterprise,Active,25,5,416,22.7
+LOG_0955,EMP_1021,2026-01,IT,MS Copilot,Active,30,7,60,4.5
+LOG_0268,EMP_1025,2026-01,Finance,ChatGPT Enterprise,Active,25,21,58,4.7
+LOG_1876,EMP_1025,2026-01,R&D,ChatGPT Enterprise,Active,25,9,120,7.2
+LOG_1090,EMP_1026,2026-01,IT,Claude for Work,Active,20,6,385,18.8
+LOG_0071,EMP_1029,2026-01,R&D,ChatGPT Enterprise,Active,25,21,229,10.6
+LOG_1426,EMP_1029,2026-01,Sales,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1003,EMP_1031,2026-01,Finance,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_1072,EMP_1031,2026-01,IT,ChatGPT Enterprise,Active,25,16,488,24.2
+LOG_1127,EMP_1034,2026-01,Operations,Claude for Work,Active,20,21,318,17.8
+LOG_0545,EMP_1035,2026-01,Finance,Claude for Work,Provisioned (Inactive),20,0,7,0.0
+LOG_0289,EMP_1038,2026-01,IT,Claude for Work,Active,20,21,61,2.3
+LOG_0729,EMP_1042,2026-01,IT,MS Copilot,Active,30,6,425,22.7
+LOG_0317,EMP_1043,2026-01,IT,Claude for Work,Active,20,10,363,19.5
+LOG_1390,EMP_1044,2026-01,R&D,ChatGPT Enterprise,Active,25,8,149,9.1
+LOG_1632,EMP_1046,2026-01,Operations,Claude for Work,Active,20,19,57,2.8
+LOG_1364,EMP_1047,2026-01,Marketing,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_0096,EMP_1048,2026-01,Operations,ChatGPT Enterprise,Active,25,21,145,7.3
+LOG_1626,EMP_1049,2026-01,Finance,ChatGPT Enterprise,Active,25,14,134,7.0
+LOG_0291,EMP_1052,2026-01,R&D,Claude for Work,Active,20,16,56,2.0
+LOG_1189,EMP_1052,2026-01,Marketing,ChatGPT Enterprise,Active,25,18,351,18.2
+LOG_1844,EMP_1058,2026-01,R&D,ChatGPT Enterprise,Active,25,21,264,12.6
+LOG_0149,EMP_1059,2026-01,Sales,MS Copilot,Active,30,9,282,14.2
+LOG_0822,EMP_1062,2026-01,R&D,ChatGPT Enterprise,Active,25,7,128,7.1
+LOG_0544,EMP_1064,2026-01,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,2,0.0
+LOG_1512,EMP_1066,2026-01,IT,MS Copilot,Active,30,5,160,9.5
+LOG_0140,EMP_1067,2026-01,R&D,Claude for Work,Active,20,19,396,19.1
+LOG_1492,EMP_1069,2026-01,IT,MS Copilot,Active,30,5,323,17.7
+LOG_0996,EMP_1071,2026-01,IT,MS Copilot,Active,30,17,172,7.8
+LOG_1299,EMP_1071,2026-01,IT,ChatGPT Enterprise,Active,25,11,469,22.7
+LOG_0878,EMP_1072,2026-01,Marketing,ChatGPT Enterprise,Active,25,13,336,16.5
+LOG_1337,EMP_1074,2026-01,R&D,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_0221,EMP_1075,2026-01,IT,MS Copilot,Active,30,5,352,18.5
+LOG_1469,EMP_1077,2026-01,Finance,Claude for Work,Active,20,11,351,19.0
+LOG_0595,EMP_1079,2026-01,Finance,Claude for Work,Active,20,6,316,15.9
+LOG_1822,EMP_1082,2026-01,Operations,ChatGPT Enterprise,Active,25,8,497,25.2
+LOG_0034,EMP_1083,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_1604,EMP_1083,2026-01,R&D,Claude for Work,Active,20,12,133,6.9
+LOG_1435,EMP_1085,2026-01,IT,Claude for Work,Active,20,20,370,17.9
+LOG_1311,EMP_1086,2026-01,Operations,Claude for Work,Active,20,16,142,7.1
+LOG_1627,EMP_1087,2026-01,Marketing,MS Copilot,Suspended,30,0,0,0.0
+LOG_0365,EMP_1088,2026-01,Finance,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_0230,EMP_1090,2026-01,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_1540,EMP_1092,2026-01,Finance,ChatGPT Enterprise,Active,25,7,111,6.8
+LOG_0539,EMP_1097,2026-01,R&D,ChatGPT Enterprise,Active,25,13,245,11.4
+LOG_0333,EMP_1098,2026-01,Finance,Claude for Work,Active,20,19,63,3.7
+LOG_0851,EMP_1100,2026-01,Sales,MS Copilot,Active,30,11,358,19.8
+LOG_0180,EMP_1102,2026-01,Sales,ChatGPT Enterprise,Active,25,18,459,24.7
+LOG_0277,EMP_1102,2026-01,HR,MS Copilot,Active,30,7,105,6.2
+LOG_1958,EMP_1103,2026-01,Operations,Claude for Work,Active,20,14,257,12.2
+LOG_0132,EMP_1104,2026-01,Operations,ChatGPT Enterprise,Active,25,9,102,6.9
+LOG_1087,EMP_1104,2026-01,HR,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_1058,EMP_1105,2026-01,R&D,MS Copilot,Active,30,11,64,4.5
+LOG_1276,EMP_1105,2026-01,R&D,Claude for Work,Active,20,17,383,20.0
+LOG_1323,EMP_1107,2026-01,HR,MS Copilot,Active,30,15,431,23.2
+LOG_1594,EMP_1107,2026-01,R&D,MS Copilot,Active,30,10,483,25.3
+LOG_1772,EMP_1107,2026-01,IT,ChatGPT Enterprise,Active,25,20,164,8.9
+LOG_1929,EMP_1107,2026-01,Operations,MS Copilot,Active,30,20,325,16.0
+LOG_1157,EMP_1108,2026-01,Sales,MS Copilot,Active,30,20,428,23.0
+LOG_0888,EMP_1110,2026-01,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,6,0.0
+LOG_0118,EMP_1111,2026-01,Operations,MS Copilot,Active,30,7,196,11.7
+LOG_1247,EMP_1113,2026-01,HR,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1458,EMP_1114,2026-01,Finance,MS Copilot,Provisioned (Inactive),30,0,0,0.0
+LOG_0084,EMP_1115,2026-01,Sales,MS Copilot,Active,30,14,295,15.7
+LOG_0706,EMP_1115,2026-01,R&D,ChatGPT Enterprise,Active,25,7,433,20.7
+LOG_1310,EMP_1115,2026-01,Finance,MS Copilot,Active,30,7,52,2.0
+LOG_1784,EMP_1115,2026-01,Sales,Claude for Work,Active,20,13,99,5.8
+LOG_0007,EMP_1119,2026-01,HR,MS Copilot,Provisioned (Inactive),30,0,6,0.0
+LOG_1491,EMP_1119,2026-01,IT,ChatGPT Enterprise,Active,25,6,217,12.7
+LOG_0244,EMP_1120,2026-01,Operations,MS Copilot,Provisioned (Inactive),30,0,6,0.0
+LOG_1551,EMP_1121,2026-01,HR,MS Copilot,Active,30,15,443,23.8
+LOG_0002,EMP_1125,2026-01,Marketing,Claude for Work,Active,20,11,171,8.0
+LOG_0690,EMP_1129,2026-01,IT,ChatGPT Enterprise,Active,25,5,163,9.9
+LOG_1740,EMP_1132,2026-01,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_1733,EMP_1133,2026-01,Operations,ChatGPT Enterprise,Active,25,21,247,13.2
+LOG_1833,EMP_1135,2026-01,Operations,ChatGPT Enterprise,Active,25,7,74,4.9
+LOG_0177,EMP_1136,2026-01,Operations,Claude for Work,Active,20,7,50,3.7
+LOG_0411,EMP_1136,2026-01,IT,MS Copilot,Active,30,6,74,3.4
+LOG_1547,EMP_1136,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_1943,EMP_1136,2026-01,Finance,MS Copilot,Active,30,6,124,6.4
+LOG_1526,EMP_1140,2026-01,Operations,MS Copilot,Active,30,8,88,4.7
+LOG_1921,EMP_1140,2026-01,Sales,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1395,EMP_1141,2026-01,Operations,MS Copilot,Active,30,20,362,17.7
+LOG_0091,EMP_1142,2026-01,Sales,Claude for Work,Active,20,21,139,6.9
+LOG_0951,EMP_1147,2026-01,R&D,Claude for Work,Active,20,14,132,8.3
+LOG_1309,EMP_1149,2026-01,R&D,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_1464,EMP_1149,2026-01,Finance,ChatGPT Enterprise,Active,25,16,340,17.3
+LOG_1487,EMP_1149,2026-01,R&D,MS Copilot,Active,30,10,263,12.2
+LOG_1750,EMP_1150,2026-01,R&D,Claude for Work,Active,20,10,434,22.7
+LOG_1964,EMP_1150,2026-01,Sales,Claude for Work,Active,20,13,130,6.6
+LOG_0337,EMP_1151,2026-01,R&D,MS Copilot,Active,30,18,129,7.0
+LOG_1619,EMP_1152,2026-01,R&D,Claude for Work,Active,20,16,411,22.1
+LOG_1082,EMP_1153,2026-01,R&D,MS Copilot,Active,30,12,161,7.4
+LOG_0629,EMP_1154,2026-01,Sales,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_0748,EMP_1154,2026-01,R&D,ChatGPT Enterprise,Active,25,8,114,5.1
+LOG_0719,EMP_1158,2026-01,Sales,Claude for Work,Active,20,13,190,9.1
+LOG_1770,EMP_1160,2026-01,IT,Claude for Work,Active,20,20,341,18.5
+LOG_1660,EMP_1163,2026-01,Sales,Claude for Work,Active,20,12,427,21.1
+LOG_1998,EMP_1164,2026-01,R&D,Claude for Work,Active,20,19,54,1.8
+LOG_0631,EMP_1167,2026-01,Operations,ChatGPT Enterprise,Active,25,15,170,8.6
+LOG_0547,EMP_1168,2026-01,Marketing,MS Copilot,Active,30,12,70,4.4
+LOG_1114,EMP_1168,2026-01,Sales,MS Copilot,Active,30,15,75,3.5
+LOG_1354,EMP_1172,2026-01,IT,ChatGPT Enterprise,Active,25,13,320,17.1
+LOG_0450,EMP_1173,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0871,EMP_1174,2026-01,Marketing,ChatGPT Enterprise,Active,25,18,144,7.4
+LOG_0849,EMP_1177,2026-01,Sales,ChatGPT Enterprise,Active,25,13,468,23.0
+LOG_0185,EMP_1179,2026-01,Marketing,MS Copilot,Active,30,19,160,8.9
+LOG_1755,EMP_1181,2026-01,R&D,MS Copilot,Active,30,5,114,6.5
+LOG_0465,EMP_1183,2026-01,R&D,MS Copilot,Active,30,14,73,3.3
+LOG_1279,EMP_1187,2026-01,IT,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_0720,EMP_1188,2026-01,IT,ChatGPT Enterprise,Active,25,21,112,6.9
+LOG_1108,EMP_1189,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_1705,EMP_1190,2026-01,HR,MS Copilot,Active,30,8,447,21.6
+LOG_0612,EMP_1192,2026-01,Sales,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_1102,EMP_1194,2026-01,Operations,ChatGPT Enterprise,Active,25,11,390,21.3
+LOG_0247,EMP_1196,2026-01,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_0482,EMP_1196,2026-01,Sales,ChatGPT Enterprise,Active,25,7,178,10.2
+LOG_1673,EMP_1196,2026-01,IT,ChatGPT Enterprise,Active,25,21,126,5.4
+LOG_0736,EMP_1197,2026-01,Sales,ChatGPT Enterprise,Active,25,11,338,17.8
+LOG_0183,EMP_1204,2026-01,HR,Claude for Work,Active,20,5,499,25.6
+LOG_1676,EMP_1206,2026-01,Finance,MS Copilot,Active,30,19,161,9.4
+LOG_0578,EMP_1211,2026-01,Finance,ChatGPT Enterprise,Active,25,14,493,24.8
+LOG_1071,EMP_1211,2026-01,Marketing,Claude for Work,Active,20,5,100,6.2
+LOG_0423,EMP_1212,2026-01,IT,Claude for Work,Active,20,9,114,5.7
+LOG_1204,EMP_1215,2026-01,Finance,ChatGPT Enterprise,Active,25,7,427,22.6
+LOG_0374,EMP_1217,2026-01,Marketing,Claude for Work,Active,20,21,475,23.3
+LOG_0577,EMP_1220,2026-01,R&D,Claude for Work,Active,20,9,56,2.2
+LOG_0259,EMP_1223,2026-01,HR,MS Copilot,Active,30,16,288,14.6
+LOG_0380,EMP_1224,2026-01,Finance,Claude for Work,Active,20,14,394,19.0
+LOG_1228,EMP_1224,2026-01,Sales,Claude for Work,Active,20,14,392,20.9
+LOG_0243,EMP_1225,2026-01,R&D,MS Copilot,Active,30,9,93,6.1
+LOG_0619,EMP_1226,2026-01,IT,MS Copilot,Active,30,6,344,17.4
+LOG_1690,EMP_1226,2026-01,R&D,MS Copilot,Active,30,19,406,19.6
+LOG_0534,EMP_1227,2026-01,Marketing,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0999,EMP_1228,2026-01,R&D,ChatGPT Enterprise,Active,25,16,450,24.0
+LOG_0011,EMP_1229,2026-01,HR,ChatGPT Enterprise,Active,25,18,130,6.3
+LOG_0730,EMP_1230,2026-01,HR,MS Copilot,Active,30,18,489,26.3
+LOG_0573,EMP_1232,2026-01,Finance,Claude for Work,Active,20,17,424,21.8
+LOG_0983,EMP_1232,2026-01,Operations,ChatGPT Enterprise,Active,25,7,332,17.4
+LOG_1280,EMP_1234,2026-01,Sales,ChatGPT Enterprise,Active,25,9,169,8.9
+LOG_1905,EMP_1234,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_1054,EMP_1235,2026-01,R&D,MS Copilot,Active,30,10,445,22.4
+LOG_0105,EMP_1236,2026-01,Operations,MS Copilot,Active,30,7,264,13.8
+LOG_1466,EMP_1237,2026-01,HR,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_1758,EMP_1237,2026-01,Finance,Claude for Work,Active,20,10,138,6.1
+LOG_1372,EMP_1244,2026-01,R&D,MS Copilot,Active,30,7,446,24.3
+LOG_1217,EMP_1245,2026-01,Sales,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1867,EMP_1246,2026-01,R&D,Claude for Work,Active,20,18,73,4.5
+LOG_0258,EMP_1249,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,0,4,0.0
+LOG_0312,EMP_1249,2026-01,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1202,EMP_1252,2026-01,Sales,ChatGPT Enterprise,Active,25,12,120,6.7
+LOG_0890,EMP_1253,2026-01,Marketing,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_1405,EMP_1255,2026-01,Operations,MS Copilot,Active,30,10,348,17.6
+LOG_1530,EMP_1255,2026-01,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_0635,EMP_1256,2026-01,IT,Claude for Work,Active,20,5,365,19.1
+LOG_0063,EMP_1259,2026-01,Operations,Claude for Work,Active,20,18,230,12.2
+LOG_0422,EMP_1260,2026-01,Operations,Claude for Work,Active,20,10,128,7.1
+LOG_1952,EMP_1261,2026-01,IT,ChatGPT Enterprise,Active,25,15,91,5.5
+LOG_0217,EMP_1263,2026-01,Sales,MS Copilot,Active,30,18,337,18.4
+LOG_1266,EMP_1264,2026-01,R&D,Claude for Work,Active,20,8,400,21.6
+LOG_0408,EMP_1265,2026-01,IT,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_1978,EMP_1266,2026-01,Operations,MS Copilot,Provisioned (Inactive),30,1,6,0.0
+LOG_1439,EMP_1268,2026-01,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_0103,EMP_1274,2026-01,IT,MS Copilot,Active,30,20,106,4.6
+LOG_0892,EMP_1274,2026-01,Operations,ChatGPT Enterprise,Active,25,15,281,13.6
+LOG_1136,EMP_1274,2026-01,Sales,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_1898,EMP_1280,2026-01,Marketing,Claude for Work,Active,20,12,52,3.4
+LOG_1877,EMP_1281,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_1101,EMP_1282,2026-01,Operations,ChatGPT Enterprise,Active,25,11,179,10.0
+LOG_1643,EMP_1283,2026-01,Finance,Claude for Work,Active,20,9,247,11.5
+LOG_0945,EMP_1285,2026-01,R&D,MS Copilot,Active,30,13,278,15.6
+LOG_1638,EMP_1288,2026-01,IT,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_1167,EMP_1290,2026-01,HR,Claude for Work,Active,20,20,383,19.6
+LOG_0757,EMP_1292,2026-01,Finance,ChatGPT Enterprise,Active,25,19,112,5.7
+LOG_0128,EMP_1296,2026-01,Marketing,Claude for Work,Active,20,19,226,11.4
+LOG_0189,EMP_1297,2026-01,HR,ChatGPT Enterprise,Active,25,17,265,14.1
+LOG_0394,EMP_1299,2026-01,Sales,ChatGPT Enterprise,Active,25,20,155,7.0
+LOG_0514,EMP_1299,2026-01,Finance,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_0546,EMP_1300,2026-01,HR,Claude for Work,Active,20,16,487,24.7
+LOG_0553,EMP_1301,2026-01,HR,ChatGPT Enterprise,Active,25,7,473,24.1
+LOG_0151,EMP_1309,2026-01,Marketing,ChatGPT Enterprise,Active,25,19,105,6.9
+LOG_0491,EMP_1310,2026-01,Sales,ChatGPT Enterprise,Active,25,18,362,18.6
+LOG_0943,EMP_1312,2026-01,Finance,Claude for Work,Active,20,10,489,26.0
+LOG_0820,EMP_1313,2026-01,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,4,0.0
+LOG_0303,EMP_1315,2026-01,Operations,Claude for Work,Active,20,19,202,9.1
+LOG_1141,EMP_1317,2026-01,R&D,MS Copilot,Active,30,14,105,6.1
+LOG_1341,EMP_1321,2026-01,Sales,Claude for Work,Active,20,19,387,21.0
+LOG_1387,EMP_1321,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_1535,EMP_1322,2026-01,HR,Claude for Work,Active,20,19,272,14.1
+LOG_0492,EMP_1325,2026-01,Operations,ChatGPT Enterprise,Active,25,9,354,18.1
+LOG_0964,EMP_1326,2026-01,Sales,Claude for Work,Active,20,19,125,6.1
+LOG_1586,EMP_1327,2026-01,IT,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1732,EMP_1327,2026-01,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_0541,EMP_1328,2026-01,Finance,Claude for Work,Active,20,20,111,6.9
+LOG_0519,EMP_1331,2026-01,Sales,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1713,EMP_1331,2026-01,Operations,MS Copilot,Suspended,30,0,0,0.0
+LOG_0275,EMP_1332,2026-01,Marketing,ChatGPT Enterprise,Active,25,10,86,4.0
+LOG_1859,EMP_1335,2026-01,Marketing,MS Copilot,Active,30,13,102,5.1
+LOG_1232,EMP_1337,2026-01,R&D,MS Copilot,Active,30,20,54,2.2
+LOG_1982,EMP_1339,2026-01,Marketing,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_0758,EMP_1340,2026-01,Sales,ChatGPT Enterprise,Active,25,6,345,17.3
+LOG_0475,EMP_1341,2026-01,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0030,EMP_1343,2026-01,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_1281,EMP_1343,2026-01,R&D,MS Copilot,Suspended,30,0,0,0.0
+LOG_0168,EMP_1349,2026-01,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_1944,EMP_1349,2026-01,Marketing,MS Copilot,Active,30,13,235,12.6
+LOG_1965,EMP_1349,2026-01,R&D,ChatGPT Enterprise,Active,25,7,398,19.5
+LOG_1745,EMP_1351,2026-01,IT,Claude for Work,Active,20,18,369,17.5
+LOG_1930,EMP_1351,2026-01,IT,Claude for Work,Active,20,18,309,17.0
+LOG_1362,EMP_1352,2026-01,IT,ChatGPT Enterprise,Active,25,14,485,24.3
+LOG_0319,EMP_1353,2026-01,Sales,Claude for Work,Active,20,17,74,5.3
+LOG_1915,EMP_1354,2026-01,Marketing,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1953,EMP_1354,2026-01,R&D,Claude for Work,Active,20,11,122,5.8
+LOG_1345,EMP_1355,2026-01,HR,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_1810,EMP_1355,2026-01,R&D,MS Copilot,Active,30,8,467,25.3
+LOG_1099,EMP_1356,2026-01,R&D,ChatGPT Enterprise,Active,25,15,148,9.1
+LOG_0485,EMP_1358,2026-01,Sales,Claude for Work,Active,20,14,463,22.3
+LOG_0605,EMP_1359,2026-01,R&D,MS Copilot,Active,30,7,492,23.7
+LOG_0819,EMP_1360,2026-01,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_0947,EMP_1360,2026-01,Finance,ChatGPT Enterprise,Active,25,8,496,25.0
+LOG_1440,EMP_1364,2026-01,Marketing,MS Copilot,Active,30,9,442,23.9
+LOG_0009,EMP_1366,2026-01,HR,Claude for Work,Active,20,18,291,14.7
+LOG_1025,EMP_1367,2026-01,R&D,Claude for Work,Active,20,5,213,10.1
+LOG_0431,EMP_1371,2026-01,R&D,MS Copilot,Provisioned (Inactive),30,1,6,0.0
+LOG_1752,EMP_1371,2026-01,Sales,Claude for Work,Active,20,18,177,8.9
+LOG_0894,EMP_1372,2026-01,Finance,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_1581,EMP_1373,2026-01,R&D,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_1688,EMP_1373,2026-01,HR,ChatGPT Enterprise,Active,25,11,160,7.7
+LOG_1468,EMP_1375,2026-01,IT,ChatGPT Enterprise,Active,25,6,480,23.2
+LOG_1062,EMP_1379,2026-01,Marketing,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_1110,EMP_1379,2026-01,R&D,Claude for Work,Active,20,19,281,15.5
+LOG_0459,EMP_1382,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_0505,EMP_1382,2026-01,Sales,ChatGPT Enterprise,Active,25,12,93,5.3
+LOG_1709,EMP_1383,2026-01,Sales,MS Copilot,Suspended,30,0,0,0.0
+LOG_0308,EMP_1384,2026-01,Operations,ChatGPT Enterprise,Active,25,13,450,21.8
+LOG_1947,EMP_1385,2026-01,Marketing,ChatGPT Enterprise,Active,25,8,295,16.3
+LOG_0622,EMP_1386,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,0,0.0
+LOG_0971,EMP_1387,2026-01,R&D,Claude for Work,Active,20,10,119,7.6
+LOG_0883,EMP_1390,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_1015,EMP_1390,2026-01,R&D,Claude for Work,Active,20,17,461,24.4
+LOG_0241,EMP_1392,2026-01,Marketing,Claude for Work,Active,20,15,153,8.0
+LOG_0862,EMP_1392,2026-01,Marketing,Claude for Work,Active,20,7,477,23.7
+LOG_0058,EMP_1393,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1039,EMP_1393,2026-01,HR,ChatGPT Enterprise,Active,25,8,67,3.3
+LOG_1802,EMP_1394,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_0025,EMP_1395,2026-01,IT,Claude for Work,Provisioned (Inactive),20,0,8,0.0
+LOG_1445,EMP_1395,2026-01,Operations,MS Copilot,Active,30,10,197,10.9
+LOG_1461,EMP_1396,2026-01,R&D,ChatGPT Enterprise,Active,25,21,68,3.1
+LOG_0357,EMP_1397,2026-01,IT,Claude for Work,Active,20,8,147,7.6
+LOG_1963,EMP_1397,2026-01,Marketing,Claude for Work,Suspended,20,0,0,0.0
+LOG_0722,EMP_1398,2026-01,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_0807,EMP_1398,2026-01,Sales,MS Copilot,Active,30,13,299,15.6
+LOG_1768,EMP_1398,2026-01,IT,Claude for Work,Active,20,7,230,10.7
+LOG_1596,EMP_1402,2026-01,HR,ChatGPT Enterprise,Active,25,7,155,9.1
+LOG_0832,EMP_1404,2026-01,Finance,MS Copilot,Active,30,8,110,6.4
+LOG_1143,EMP_1407,2026-01,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_0550,EMP_1408,2026-01,Operations,Claude for Work,Active,20,13,306,15.1
+LOG_1182,EMP_1408,2026-01,Marketing,Claude for Work,Active,20,17,131,6.2
+LOG_1269,EMP_1408,2026-01,IT,ChatGPT Enterprise,Active,25,8,405,21.4
+LOG_0789,EMP_1410,2026-01,R&D,Claude for Work,Active,20,5,467,22.4
+LOG_1093,EMP_1411,2026-01,Marketing,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_1655,EMP_1413,2026-01,IT,MS Copilot,Active,30,10,368,18.9
+LOG_0012,EMP_1414,2026-01,IT,Claude for Work,Active,20,10,103,5.8
+LOG_1327,EMP_1416,2026-01,R&D,MS Copilot,Active,30,10,430,21.4
+LOG_1066,EMP_1417,2026-01,Operations,ChatGPT Enterprise,Active,25,20,329,16.4
+LOG_1142,EMP_1417,2026-01,Sales,Claude for Work,Active,20,21,278,15.0
+LOG_1303,EMP_1417,2026-01,R&D,MS Copilot,Active,30,10,360,17.1
+LOG_0038,EMP_1420,2026-01,R&D,MS Copilot,Provisioned (Inactive),30,0,1,0.0
+LOG_0430,EMP_1420,2026-01,IT,Claude for Work,Active,20,5,59,4.7
+LOG_1624,EMP_1421,2026-01,Sales,MS Copilot,Active,30,17,451,24.2
+LOG_1658,EMP_1421,2026-01,Marketing,ChatGPT Enterprise,Active,25,6,193,9.1
+LOG_0021,EMP_1424,2026-01,Marketing,Claude for Work,Active,20,11,90,6.2
+LOG_0306,EMP_1425,2026-01,Operations,ChatGPT Enterprise,Active,25,18,144,8.4
+LOG_0272,EMP_1427,2026-01,Finance,ChatGPT Enterprise,Active,25,13,244,14.1
+LOG_1049,EMP_1427,2026-01,IT,MS Copilot,Active,30,20,400,20.6
+LOG_1502,EMP_1427,2026-01,Operations,MS Copilot,Active,30,15,409,22.1
+LOG_1846,EMP_1427,2026-01,Finance,ChatGPT Enterprise,Active,25,17,144,7.6
+LOG_1557,EMP_1428,2026-01,IT,Claude for Work,Active,20,7,471,24.6
+LOG_1698,EMP_1428,2026-01,R&D,MS Copilot,Active,30,16,454,22.9
+LOG_0240,EMP_1430,2026-01,IT,ChatGPT Enterprise,Active,25,6,122,5.3
+LOG_1891,EMP_1432,2026-01,IT,MS Copilot,Active,30,7,92,5.0
+LOG_0850,EMP_1433,2026-01,R&D,Claude for Work,Active,20,12,256,14.3
+LOG_1498,EMP_1436,2026-01,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0535,EMP_1437,2026-01,Finance,ChatGPT Enterprise,Active,25,17,376,19.7
+LOG_0172,EMP_1442,2026-01,Operations,MS Copilot,Active,30,7,210,10.6
+LOG_0184,EMP_1442,2026-01,Operations,ChatGPT Enterprise,Active,25,10,183,9.1
+LOG_1671,EMP_1444,2026-01,Finance,MS Copilot,Provisioned (Inactive),30,0,8,0.0
+LOG_0607,EMP_1445,2026-01,IT,MS Copilot,Active,30,14,347,18.2
+LOG_0980,EMP_1448,2026-01,Finance,Claude for Work,Active,20,5,397,19.4
+LOG_0173,EMP_1451,2026-01,HR,MS Copilot,Active,30,14,221,10.7
+LOG_0307,EMP_1451,2026-01,IT,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_0827,EMP_1456,2026-01,Sales,Claude for Work,Active,20,19,449,22.7
+LOG_1997,EMP_1459,2026-01,Operations,MS Copilot,Active,30,13,350,18.9
+LOG_1988,EMP_1463,2026-01,R&D,ChatGPT Enterprise,Active,25,16,453,23.1
+LOG_1516,EMP_1469,2026-01,HR,Claude for Work,Active,20,7,291,16.4
+LOG_0426,EMP_1471,2026-01,R&D,ChatGPT Enterprise,Active,25,8,83,4.1
+LOG_0372,EMP_1473,2026-01,R&D,Claude for Work,Active,20,6,482,26.0
+LOG_1097,EMP_1479,2026-01,IT,MS Copilot,Active,30,6,142,8.9
+LOG_0348,EMP_1481,2026-01,IT,MS Copilot,Active,30,17,357,19.0
+LOG_0946,EMP_1482,2026-01,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_0560,EMP_1484,2026-01,Sales,Claude for Work,Active,20,16,121,7.8
+LOG_1753,EMP_1484,2026-01,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_0704,EMP_1486,2026-01,R&D,ChatGPT Enterprise,Active,25,9,400,19.4
+LOG_1984,EMP_1486,2026-01,IT,ChatGPT Enterprise,Active,25,9,436,23.5
+LOG_1607,EMP_1487,2026-01,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0015,EMP_1490,2026-01,IT,MS Copilot,Provisioned (Inactive),30,1,6,0.0
+LOG_0944,EMP_1490,2026-01,R&D,ChatGPT Enterprise,Active,25,10,337,17.2
+LOG_1010,EMP_1490,2026-01,Marketing,MS Copilot,Active,30,16,253,13.4
+LOG_1990,EMP_1490,2026-01,IT,Claude for Work,Active,20,20,379,19.5
+LOG_0815,EMP_1491,2026-01,IT,ChatGPT Enterprise,Active,25,21,433,22.3
+LOG_1966,EMP_1492,2026-01,Finance,MS Copilot,Provisioned (Inactive),30,1,2,0.0
+LOG_1218,EMP_1493,2026-01,R&D,ChatGPT Enterprise,Active,25,10,295,16.3
+LOG_0347,EMP_1494,2026-01,Finance,ChatGPT Enterprise,Active,25,19,476,24.3
+LOG_1504,EMP_1495,2026-01,HR,Claude for Work,Active,20,20,164,9.0
+LOG_0062,EMP_1497,2026-01,HR,Claude for Work,Active,20,10,148,8.6
+LOG_1421,EMP_1498,2026-01,R&D,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_1545,EMP_1498,2026-01,HR,Claude for Work,Active,20,10,230,11.4
+LOG_1628,EMP_1500,2026-01,Marketing,Claude for Work,Active,20,13,264,12.5
+LOG_1863,EMP_1500,2026-01,IT,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_1473,EMP_1000,2026-02,HR,MS Copilot,Active,30,12,453,23.8
+LOG_1275,EMP_1002,2026-02,Sales,ChatGPT Enterprise,Active,25,12,215,11.1
+LOG_1778,EMP_1002,2026-02,IT,ChatGPT Enterprise,Active,25,14,254,12.1
+LOG_1196,EMP_1006,2026-02,HR,ChatGPT Enterprise,Active,25,6,285,13.6
+LOG_0085,EMP_1010,2026-02,Sales,MS Copilot,Active,30,5,374,19.8
+LOG_1682,EMP_1010,2026-02,Sales,ChatGPT Enterprise,Active,25,18,489,26.0
+LOG_1272,EMP_1014,2026-02,Sales,ChatGPT Enterprise,Active,25,14,407,20.4
+LOG_0889,EMP_1024,2026-02,IT,Claude for Work,Active,20,13,231,13.5
+LOG_1711,EMP_1025,2026-02,Sales,MS Copilot,Active,30,9,303,16.7
+LOG_0896,EMP_1026,2026-02,Sales,MS Copilot,Active,30,15,393,18.7
+LOG_1172,EMP_1027,2026-02,Finance,Claude for Work,Active,20,21,146,6.9
+LOG_1565,EMP_1030,2026-02,R&D,MS Copilot,Active,30,11,415,20.5
+LOG_0538,EMP_1031,2026-02,IT,Claude for Work,Active,20,18,252,11.8
+LOG_0090,EMP_1036,2026-02,R&D,MS Copilot,Active,30,16,144,7.3
+LOG_1484,EMP_1038,2026-02,Finance,Claude for Work,Active,20,16,355,18.9
+LOG_0020,EMP_1040,2026-02,R&D,MS Copilot,Active,30,21,441,23.2
+LOG_1420,EMP_1040,2026-02,IT,MS Copilot,Active,30,14,322,16.5
+LOG_1044,EMP_1041,2026-02,IT,ChatGPT Enterprise,Active,25,6,229,10.5
+LOG_1417,EMP_1042,2026-02,Sales,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1462,EMP_1044,2026-02,Marketing,ChatGPT Enterprise,Active,25,8,379,18.7
+LOG_0646,EMP_1045,2026-02,Sales,Claude for Work,Active,20,5,405,19.5
+LOG_1379,EMP_1045,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,1,2,0.0
+LOG_0510,EMP_1046,2026-02,R&D,Claude for Work,Active,20,6,312,16.4
+LOG_1089,EMP_1047,2026-02,Finance,ChatGPT Enterprise,Active,25,20,231,13.3
+LOG_1475,EMP_1053,2026-02,Finance,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_0285,EMP_1055,2026-02,Sales,MS Copilot,Active,30,21,282,15.0
+LOG_1906,EMP_1055,2026-02,Operations,MS Copilot,Active,30,19,284,15.2
+LOG_0059,EMP_1057,2026-02,R&D,Claude for Work,Active,20,19,497,26.4
+LOG_0598,EMP_1058,2026-02,Sales,Claude for Work,Active,20,20,157,8.3
+LOG_0127,EMP_1061,2026-02,Finance,MS Copilot,Active,30,9,168,8.6
+LOG_0331,EMP_1061,2026-02,Finance,MS Copilot,Active,30,12,149,9.2
+LOG_0843,EMP_1065,2026-02,IT,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_0874,EMP_1066,2026-02,R&D,ChatGPT Enterprise,Active,25,6,257,12.7
+LOG_0134,EMP_1067,2026-02,R&D,ChatGPT Enterprise,Active,25,5,418,22.2
+LOG_1572,EMP_1069,2026-02,Marketing,ChatGPT Enterprise,Active,25,6,65,4.3
+LOG_1869,EMP_1076,2026-02,Marketing,Claude for Work,Active,20,5,469,22.9
+LOG_0664,EMP_1077,2026-02,IT,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_1609,EMP_1082,2026-02,IT,MS Copilot,Provisioned (Inactive),30,0,7,0.0
+LOG_0912,EMP_1083,2026-02,Finance,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_1166,EMP_1083,2026-02,Sales,MS Copilot,Active,30,6,104,6.7
+LOG_0282,EMP_1085,2026-02,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,0,6,0.0
+LOG_1590,EMP_1085,2026-02,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,0,0.0
+LOG_1121,EMP_1086,2026-02,Sales,Claude for Work,Active,20,13,236,12.6
+LOG_0644,EMP_1087,2026-02,IT,MS Copilot,Active,30,12,312,15.0
+LOG_0338,EMP_1091,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_1635,EMP_1095,2026-02,Sales,ChatGPT Enterprise,Active,25,14,155,7.2
+LOG_0152,EMP_1104,2026-02,Operations,MS Copilot,Active,30,8,306,14.6
+LOG_1400,EMP_1105,2026-02,HR,Claude for Work,Active,20,11,349,16.9
+LOG_1616,EMP_1105,2026-02,R&D,MS Copilot,Active,30,11,357,17.5
+LOG_0041,EMP_1108,2026-02,HR,Claude for Work,Suspended,20,0,0,0.0
+LOG_0650,EMP_1113,2026-02,Operations,ChatGPT Enterprise,Active,25,7,160,8.0
+LOG_0737,EMP_1114,2026-02,IT,MS Copilot,Active,30,18,264,13.5
+LOG_1577,EMP_1114,2026-02,R&D,Claude for Work,Active,20,13,202,11.2
+LOG_0439,EMP_1119,2026-02,Sales,Claude for Work,Active,20,21,272,14.9
+LOG_1825,EMP_1120,2026-02,IT,ChatGPT Enterprise,Active,25,16,60,4.8
+LOG_1069,EMP_1121,2026-02,IT,Claude for Work,Provisioned (Inactive),20,0,4,0.0
+LOG_0133,EMP_1122,2026-02,Finance,Claude for Work,Active,20,18,415,20.5
+LOG_0766,EMP_1123,2026-02,IT,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_0876,EMP_1123,2026-02,IT,MS Copilot,Active,30,18,81,5.4
+LOG_1875,EMP_1123,2026-02,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_0227,EMP_1124,2026-02,Sales,ChatGPT Enterprise,Active,25,12,499,25.9
+LOG_1454,EMP_1127,2026-02,Operations,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_0329,EMP_1128,2026-02,IT,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1206,EMP_1128,2026-02,HR,MS Copilot,Active,30,15,471,25.1
+LOG_1365,EMP_1128,2026-02,Marketing,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_0403,EMP_1129,2026-02,Sales,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_1993,EMP_1131,2026-02,IT,MS Copilot,Provisioned (Inactive),30,1,9,0.0
+LOG_1104,EMP_1133,2026-02,Sales,ChatGPT Enterprise,Active,25,21,179,10.8
+LOG_1757,EMP_1133,2026-02,HR,ChatGPT Enterprise,Active,25,12,482,25.9
+LOG_0035,EMP_1138,2026-02,Marketing,ChatGPT Enterprise,Active,25,21,491,26.4
+LOG_1455,EMP_1138,2026-02,Sales,ChatGPT Enterprise,Active,25,20,218,12.2
+LOG_0487,EMP_1140,2026-02,R&D,Claude for Work,Active,20,17,119,5.1
+LOG_0014,EMP_1142,2026-02,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_0271,EMP_1142,2026-02,HR,ChatGPT Enterprise,Active,25,18,406,19.6
+LOG_0314,EMP_1143,2026-02,Sales,ChatGPT Enterprise,Active,25,7,172,7.7
+LOG_0142,EMP_1145,2026-02,IT,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_0210,EMP_1146,2026-02,Finance,MS Copilot,Active,30,5,127,7.5
+LOG_0972,EMP_1146,2026-02,Marketing,ChatGPT Enterprise,Active,25,8,99,5.1
+LOG_1219,EMP_1149,2026-02,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_1402,EMP_1151,2026-02,IT,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_0255,EMP_1152,2026-02,R&D,MS Copilot,Active,30,20,475,25.4
+LOG_1000,EMP_1154,2026-02,Operations,ChatGPT Enterprise,Active,25,17,332,16.8
+LOG_0181,EMP_1156,2026-02,R&D,ChatGPT Enterprise,Active,25,12,377,19.2
+LOG_1579,EMP_1157,2026-02,R&D,MS Copilot,Active,30,5,101,4.8
+LOG_0694,EMP_1158,2026-02,Sales,MS Copilot,Active,30,13,270,13.8
+LOG_0614,EMP_1159,2026-02,R&D,MS Copilot,Active,30,18,433,22.7
+LOG_1683,EMP_1159,2026-02,R&D,ChatGPT Enterprise,Active,25,6,199,10.6
+LOG_1785,EMP_1159,2026-02,Sales,Claude for Work,Active,20,9,284,13.9
+LOG_1186,EMP_1162,2026-02,Finance,Claude for Work,Active,20,5,347,18.0
+LOG_1490,EMP_1162,2026-02,Sales,Claude for Work,Active,20,10,332,16.0
+LOG_0245,EMP_1163,2026-02,HR,ChatGPT Enterprise,Active,25,20,265,14.5
+LOG_0269,EMP_1167,2026-02,Operations,ChatGPT Enterprise,Active,25,14,468,24.7
+LOG_0435,EMP_1170,2026-02,Marketing,ChatGPT Enterprise,Active,25,7,201,9.2
+LOG_0310,EMP_1172,2026-02,Operations,Claude for Work,Active,20,5,338,18.5
+LOG_1708,EMP_1176,2026-02,IT,Claude for Work,Active,20,15,236,11.6
+LOG_0606,EMP_1179,2026-02,Operations,ChatGPT Enterprise,Active,25,20,163,8.6
+LOG_1897,EMP_1181,2026-02,Sales,MS Copilot,Active,30,13,184,10.0
+LOG_1841,EMP_1183,2026-02,HR,MS Copilot,Provisioned (Inactive),30,0,2,0.0
+LOG_1983,EMP_1184,2026-02,Sales,ChatGPT Enterprise,Active,25,6,446,22.7
+LOG_0047,EMP_1185,2026-02,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_0808,EMP_1185,2026-02,HR,Claude for Work,Active,20,21,404,21.2
+LOG_0802,EMP_1186,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_1223,EMP_1186,2026-02,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_1890,EMP_1186,2026-02,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_0895,EMP_1187,2026-02,R&D,ChatGPT Enterprise,Active,25,17,241,12.3
+LOG_0684,EMP_1190,2026-02,Finance,MS Copilot,Active,30,14,301,14.6
+LOG_0811,EMP_1190,2026-02,IT,ChatGPT Enterprise,Active,25,8,294,15.6
+LOG_1513,EMP_1190,2026-02,HR,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0764,EMP_1191,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_0903,EMP_1191,2026-02,Finance,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1080,EMP_1192,2026-02,Sales,MS Copilot,Active,30,16,137,8.1
+LOG_1222,EMP_1192,2026-02,HR,MS Copilot,Active,30,16,353,17.0
+LOG_1150,EMP_1193,2026-02,Operations,ChatGPT Enterprise,Active,25,19,132,6.9
+LOG_0053,EMP_1195,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,0,1,0.0
+LOG_1169,EMP_1196,2026-02,Operations,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_1741,EMP_1198,2026-02,Operations,ChatGPT Enterprise,Active,25,17,139,8.6
+LOG_0081,EMP_1204,2026-02,Sales,Claude for Work,Active,20,18,269,12.6
+LOG_0039,EMP_1205,2026-02,HR,MS Copilot,Active,30,10,465,24.0
+LOG_1878,EMP_1206,2026-02,R&D,Claude for Work,Active,20,19,89,4.3
+LOG_1495,EMP_1208,2026-02,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_0685,EMP_1209,2026-02,HR,ChatGPT Enterprise,Provisioned (Inactive),25,1,4,0.0
+LOG_0399,EMP_1210,2026-02,Marketing,MS Copilot,Active,30,20,87,3.8
+LOG_1884,EMP_1211,2026-02,R&D,MS Copilot,Active,30,5,266,13.0
+LOG_1955,EMP_1213,2026-02,R&D,ChatGPT Enterprise,Active,25,17,172,10.4
+LOG_1293,EMP_1214,2026-02,Marketing,Claude for Work,Active,20,21,178,8.9
+LOG_1756,EMP_1215,2026-02,IT,MS Copilot,Active,30,5,406,19.9
+LOG_1837,EMP_1218,2026-02,HR,Claude for Work,Active,20,20,125,7.5
+LOG_0192,EMP_1223,2026-02,IT,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_1063,EMP_1224,2026-02,Sales,MS Copilot,Active,30,10,476,22.9
+LOG_1188,EMP_1227,2026-02,Finance,MS Copilot,Suspended,30,0,0,0.0
+LOG_1593,EMP_1228,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_0358,EMP_1230,2026-02,R&D,Claude for Work,Active,20,10,131,8.2
+LOG_1342,EMP_1231,2026-02,HR,ChatGPT Enterprise,Active,25,11,434,23.4
+LOG_1258,EMP_1233,2026-02,R&D,ChatGPT Enterprise,Active,25,7,223,12.8
+LOG_1481,EMP_1234,2026-02,Sales,Claude for Work,Active,20,13,444,22.9
+LOG_0673,EMP_1236,2026-02,R&D,Claude for Work,Active,20,5,258,14.8
+LOG_0325,EMP_1242,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_0254,EMP_1244,2026-02,IT,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_0949,EMP_1245,2026-02,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,9,0.0
+LOG_1537,EMP_1245,2026-02,Sales,Claude for Work,Active,20,18,396,20.4
+LOG_0866,EMP_1247,2026-02,R&D,Claude for Work,Active,20,11,62,5.1
+LOG_0350,EMP_1251,2026-02,R&D,MS Copilot,Suspended,30,0,0,0.0
+LOG_1975,EMP_1251,2026-02,Finance,Claude for Work,Provisioned (Inactive),20,0,7,0.0
+LOG_0524,EMP_1252,2026-02,R&D,MS Copilot,Active,30,20,467,23.3
+LOG_1523,EMP_1254,2026-02,IT,Claude for Work,Active,20,17,114,4.9
+LOG_0735,EMP_1257,2026-02,Marketing,MS Copilot,Active,30,20,68,4.4
+LOG_0887,EMP_1258,2026-02,R&D,MS Copilot,Active,30,12,165,9.3
+LOG_0899,EMP_1258,2026-02,Finance,MS Copilot,Active,30,21,348,17.4
+LOG_0202,EMP_1259,2026-02,HR,MS Copilot,Provisioned (Inactive),30,1,6,0.0
+LOG_1414,EMP_1259,2026-02,R&D,MS Copilot,Active,30,12,182,9.4
+LOG_0830,EMP_1260,2026-02,IT,MS Copilot,Provisioned (Inactive),30,1,6,0.0
+LOG_0558,EMP_1262,2026-02,Sales,ChatGPT Enterprise,Active,25,11,232,13.2
+LOG_1505,EMP_1262,2026-02,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_1344,EMP_1263,2026-02,IT,MS Copilot,Provisioned (Inactive),30,0,1,0.0
+LOG_1995,EMP_1263,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_1864,EMP_1265,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,0,7,0.0
+LOG_1977,EMP_1269,2026-02,R&D,MS Copilot,Active,30,19,317,17.0
+LOG_1048,EMP_1270,2026-02,Sales,Claude for Work,Active,20,10,475,25.1
+LOG_1763,EMP_1271,2026-02,Marketing,Claude for Work,Active,20,18,219,11.5
+LOG_0295,EMP_1272,2026-02,Finance,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_0634,EMP_1272,2026-02,Operations,MS Copilot,Active,30,16,228,10.7
+LOG_0250,EMP_1277,2026-02,HR,ChatGPT Enterprise,Active,25,19,166,9.5
+LOG_0940,EMP_1279,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_1601,EMP_1279,2026-02,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0209,EMP_1280,2026-02,Marketing,ChatGPT Enterprise,Active,25,21,478,24.0
+LOG_0727,EMP_1283,2026-02,Marketing,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1178,EMP_1283,2026-02,Sales,MS Copilot,Active,30,21,265,15.0
+LOG_1892,EMP_1286,2026-02,Finance,ChatGPT Enterprise,Active,25,20,195,9.1
+LOG_1728,EMP_1287,2026-02,Sales,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_1115,EMP_1291,2026-02,R&D,MS Copilot,Active,30,15,215,9.8
+LOG_0640,EMP_1294,2026-02,HR,MS Copilot,Active,30,19,195,10.7
+LOG_1347,EMP_1297,2026-02,Operations,ChatGPT Enterprise,Active,25,17,395,20.9
+LOG_0164,EMP_1298,2026-02,Sales,MS Copilot,Active,30,10,161,7.5
+LOG_1726,EMP_1299,2026-02,HR,Claude for Work,Active,20,10,293,14.5
+LOG_1611,EMP_1304,2026-02,Finance,MS Copilot,Active,30,10,287,16.0
+LOG_0572,EMP_1305,2026-02,IT,ChatGPT Enterprise,Active,25,10,333,16.8
+LOG_1283,EMP_1305,2026-02,R&D,Claude for Work,Active,20,17,104,4.4
+LOG_1541,EMP_1305,2026-02,R&D,MS Copilot,Active,30,12,101,6.3
+LOG_1973,EMP_1305,2026-02,Sales,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_0386,EMP_1309,2026-02,Operations,ChatGPT Enterprise,Active,25,8,267,13.4
+LOG_1174,EMP_1309,2026-02,HR,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0568,EMP_1311,2026-02,Sales,MS Copilot,Active,30,13,426,20.8
+LOG_1009,EMP_1314,2026-02,IT,ChatGPT Enterprise,Active,25,20,484,24.3
+LOG_0200,EMP_1319,2026-02,HR,Claude for Work,Active,20,19,358,17.9
+LOG_0300,EMP_1325,2026-02,Finance,ChatGPT Enterprise,Active,25,19,257,13.5
+LOG_0698,EMP_1329,2026-02,Finance,Claude for Work,Active,20,17,270,13.3
+LOG_0814,EMP_1332,2026-02,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_1754,EMP_1335,2026-02,IT,Claude for Work,Active,20,20,251,14.2
+LOG_1737,EMP_1338,2026-02,Sales,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_0324,EMP_1339,2026-02,Sales,MS Copilot,Suspended,30,0,0,0.0
+LOG_0442,EMP_1339,2026-02,Sales,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0937,EMP_1339,2026-02,R&D,Claude for Work,Active,20,20,269,15.2
+LOG_0581,EMP_1340,2026-02,IT,ChatGPT Enterprise,Active,25,21,414,22.6
+LOG_1366,EMP_1340,2026-02,IT,MS Copilot,Active,30,5,166,7.4
+LOG_0825,EMP_1341,2026-02,Sales,Claude for Work,Active,20,5,231,12.7
+LOG_0995,EMP_1342,2026-02,Operations,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_0527,EMP_1343,2026-02,R&D,ChatGPT Enterprise,Active,25,7,362,18.0
+LOG_1091,EMP_1344,2026-02,R&D,ChatGPT Enterprise,Active,25,17,183,9.9
+LOG_1524,EMP_1349,2026-02,R&D,MS Copilot,Active,30,13,418,20.8
+LOG_1730,EMP_1350,2026-02,Finance,ChatGPT Enterprise,Active,25,17,205,11.2
+LOG_1007,EMP_1353,2026-02,R&D,Claude for Work,Active,20,20,148,9.1
+LOG_0323,EMP_1354,2026-02,Sales,MS Copilot,Active,30,19,402,21.6
+LOG_0204,EMP_1356,2026-02,HR,ChatGPT Enterprise,Active,25,11,229,11.7
+LOG_1425,EMP_1357,2026-02,Operations,MS Copilot,Active,30,6,340,17.6
+LOG_1238,EMP_1359,2026-02,Finance,MS Copilot,Active,30,18,227,12.9
+LOG_1899,EMP_1359,2026-02,Finance,Claude for Work,Active,20,20,485,23.9
+LOG_1821,EMP_1360,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,0,6,0.0
+LOG_0837,EMP_1367,2026-02,Operations,ChatGPT Enterprise,Active,25,15,238,12.9
+LOG_0966,EMP_1367,2026-02,R&D,ChatGPT Enterprise,Active,25,8,480,24.6
+LOG_1564,EMP_1367,2026-02,R&D,MS Copilot,Active,30,15,344,16.7
+LOG_1744,EMP_1371,2026-02,Sales,MS Copilot,Active,30,7,423,22.8
+LOG_0101,EMP_1372,2026-02,Finance,MS Copilot,Active,30,18,272,15.5
+LOG_0654,EMP_1372,2026-02,Sales,ChatGPT Enterprise,Active,25,13,211,10.1
+LOG_0498,EMP_1374,2026-02,R&D,Claude for Work,Active,20,20,417,21.2
+LOG_0873,EMP_1375,2026-02,Sales,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_1465,EMP_1378,2026-02,Operations,Claude for Work,Active,20,21,337,16.6
+LOG_0500,EMP_1382,2026-02,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1794,EMP_1384,2026-02,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_1781,EMP_1387,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,0,0,0.0
+LOG_0615,EMP_1397,2026-02,Sales,Claude for Work,Active,20,12,308,16.3
+LOG_0175,EMP_1400,2026-02,IT,Claude for Work,Active,20,7,143,6.5
+LOG_1630,EMP_1401,2026-02,Operations,MS Copilot,Active,30,21,274,13.2
+LOG_0990,EMP_1404,2026-02,IT,Claude for Work,Active,20,8,457,23.3
+LOG_1394,EMP_1405,2026-02,R&D,ChatGPT Enterprise,Active,25,10,478,24.6
+LOG_0313,EMP_1408,2026-02,R&D,MS Copilot,Active,30,19,155,7.3
+LOG_1836,EMP_1410,2026-02,IT,ChatGPT Enterprise,Active,25,20,394,21.2
+LOG_1212,EMP_1411,2026-02,Sales,Claude for Work,Active,20,14,403,19.7
+LOG_1552,EMP_1412,2026-02,HR,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_1438,EMP_1413,2026-02,Marketing,MS Copilot,Active,30,17,66,5.0
+LOG_0586,EMP_1415,2026-02,Finance,MS Copilot,Active,30,13,418,20.2
+LOG_0401,EMP_1416,2026-02,R&D,Claude for Work,Active,20,5,380,20.5
+LOG_1376,EMP_1418,2026-02,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_1644,EMP_1419,2026-02,Sales,MS Copilot,Provisioned (Inactive),30,0,1,0.0
+LOG_1053,EMP_1421,2026-02,R&D,Claude for Work,Active,20,19,436,21.4
+LOG_1702,EMP_1421,2026-02,IT,ChatGPT Enterprise,Active,25,20,256,13.4
+LOG_0993,EMP_1423,2026-02,IT,Claude for Work,Active,20,16,199,9.4
+LOG_1500,EMP_1423,2026-02,Operations,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_1338,EMP_1424,2026-02,HR,Claude for Work,Active,20,11,309,15.8
+LOG_1211,EMP_1430,2026-02,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,4,0.0
+LOG_1300,EMP_1431,2026-02,HR,MS Copilot,Active,30,13,249,14.4
+LOG_0597,EMP_1432,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_1748,EMP_1432,2026-02,Finance,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_1474,EMP_1434,2026-02,HR,Claude for Work,Active,20,7,284,16.2
+LOG_0292,EMP_1435,2026-02,Finance,Claude for Work,Active,20,15,107,4.4
+LOG_1350,EMP_1435,2026-02,Operations,Claude for Work,Active,20,6,487,25.6
+LOG_1583,EMP_1435,2026-02,IT,Claude for Work,Active,20,9,138,8.1
+LOG_1722,EMP_1436,2026-02,IT,ChatGPT Enterprise,Active,25,17,235,13.6
+LOG_1023,EMP_1437,2026-02,Finance,MS Copilot,Active,30,8,124,8.0
+LOG_1663,EMP_1438,2026-02,Sales,Claude for Work,Active,20,13,334,18.5
+LOG_0359,EMP_1440,2026-02,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0781,EMP_1441,2026-02,R&D,ChatGPT Enterprise,Active,25,19,161,7.4
+LOG_0663,EMP_1442,2026-02,Marketing,Claude for Work,Active,20,16,248,11.8
+LOG_0437,EMP_1445,2026-02,Marketing,ChatGPT Enterprise,Active,25,15,491,23.8
+LOG_0445,EMP_1445,2026-02,Operations,Claude for Work,Active,20,6,60,2.1
+LOG_0590,EMP_1447,2026-02,Finance,ChatGPT Enterprise,Active,25,6,465,24.4
+LOG_1320,EMP_1447,2026-02,Finance,MS Copilot,Active,30,16,265,15.0
+LOG_0710,EMP_1448,2026-02,R&D,Claude for Work,Active,20,20,428,23.4
+LOG_1801,EMP_1448,2026-02,Finance,MS Copilot,Active,30,18,93,4.8
+LOG_0070,EMP_1449,2026-02,Sales,MS Copilot,Active,30,18,420,21.0
+LOG_1672,EMP_1449,2026-02,R&D,Claude for Work,Active,20,20,305,16.8
+LOG_1381,EMP_1451,2026-02,Sales,ChatGPT Enterprise,Active,25,20,218,11.0
+LOG_1634,EMP_1453,2026-02,IT,MS Copilot,Provisioned (Inactive),30,1,9,0.0
+LOG_1679,EMP_1455,2026-02,R&D,MS Copilot,Active,30,21,356,17.8
+LOG_1042,EMP_1456,2026-02,Operations,ChatGPT Enterprise,Active,25,5,278,15.3
+LOG_0953,EMP_1458,2026-02,R&D,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_0463,EMP_1462,2026-02,Sales,Claude for Work,Active,20,15,449,21.9
+LOG_1649,EMP_1462,2026-02,R&D,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_1992,EMP_1468,2026-02,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_1585,EMP_1471,2026-02,Marketing,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_0788,EMP_1473,2026-02,HR,ChatGPT Enterprise,Active,25,19,498,24.5
+LOG_1488,EMP_1474,2026-02,Finance,ChatGPT Enterprise,Active,25,6,307,16.5
+LOG_0136,EMP_1475,2026-02,HR,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_1165,EMP_1475,2026-02,Operations,Claude for Work,Active,20,8,158,9.5
+LOG_0738,EMP_1476,2026-02,Marketing,MS Copilot,Active,30,14,410,22.4
+LOG_0147,EMP_1477,2026-02,IT,Claude for Work,Active,20,8,233,11.9
+LOG_0429,EMP_1478,2026-02,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_1550,EMP_1478,2026-02,Sales,ChatGPT Enterprise,Active,25,20,441,23.4
+LOG_0997,EMP_1479,2026-02,Operations,ChatGPT Enterprise,Active,25,18,280,13.0
+LOG_0288,EMP_1482,2026-02,R&D,ChatGPT Enterprise,Active,25,9,327,18.2
+LOG_0705,EMP_1485,2026-02,Marketing,MS Copilot,Active,30,10,406,21.5
+LOG_1555,EMP_1485,2026-02,Operations,Claude for Work,Active,20,5,336,16.7
+LOG_1789,EMP_1485,2026-02,Sales,MS Copilot,Active,30,12,374,18.3
+LOG_1780,EMP_1486,2026-02,IT,Claude for Work,Active,20,6,227,12.2
+LOG_0454,EMP_1488,2026-02,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_0582,EMP_1488,2026-02,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0954,EMP_1488,2026-02,IT,ChatGPT Enterprise,Active,25,13,74,4.7
+LOG_1096,EMP_1489,2026-02,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_1845,EMP_1492,2026-02,HR,ChatGPT Enterprise,Active,25,15,382,20.5
+LOG_1393,EMP_1493,2026-02,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_1245,EMP_1494,2026-02,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_1956,EMP_1494,2026-02,Finance,Claude for Work,Active,20,13,253,13.5
+LOG_0509,EMP_1495,2026-02,Sales,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_1922,EMP_1496,2026-02,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_0786,EMP_1498,2026-02,R&D,ChatGPT Enterprise,Active,25,19,431,23.4
+LOG_1562,EMP_1000,2026-03,Marketing,Claude for Work,Active,20,12,487,25.6
+LOG_1448,EMP_1001,2026-03,IT,Claude for Work,Active,20,7,381,20.3
+LOG_1463,EMP_1004,2026-03,Operations,Claude for Work,Active,20,21,129,7.5
+LOG_0447,EMP_1007,2026-03,IT,Claude for Work,Active,20,16,337,17.3
+LOG_1359,EMP_1008,2026-03,R&D,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_0069,EMP_1009,2026-03,Operations,ChatGPT Enterprise,Active,25,8,222,10.7
+LOG_0273,EMP_1009,2026-03,Finance,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_0886,EMP_1011,2026-03,Marketing,ChatGPT Enterprise,Active,25,17,220,10.1
+LOG_0517,EMP_1012,2026-03,Sales,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_1470,EMP_1012,2026-03,R&D,MS Copilot,Active,30,14,273,13.2
+LOG_0497,EMP_1017,2026-03,HR,ChatGPT Enterprise,Active,25,9,51,3.5
+LOG_1124,EMP_1017,2026-03,Operations,MS Copilot,Active,30,18,384,18.4
+LOG_0709,EMP_1019,2026-03,R&D,Claude for Work,Active,20,9,74,3.5
+LOG_1559,EMP_1019,2026-03,Finance,MS Copilot,Active,30,16,268,12.6
+LOG_1675,EMP_1019,2026-03,HR,Claude for Work,Active,20,19,401,19.9
+LOG_0763,EMP_1022,2026-03,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_1109,EMP_1023,2026-03,Finance,ChatGPT Enterprise,Active,25,10,149,7.6
+LOG_1858,EMP_1023,2026-03,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_1759,EMP_1027,2026-03,IT,MS Copilot,Active,30,7,98,5.9
+LOG_1764,EMP_1027,2026-03,R&D,ChatGPT Enterprise,Active,25,10,329,18.4
+LOG_1151,EMP_1028,2026-03,Sales,Claude for Work,Active,20,15,261,14.5
+LOG_0251,EMP_1031,2026-03,Sales,ChatGPT Enterprise,Active,25,11,451,23.1
+LOG_0751,EMP_1032,2026-03,R&D,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_1731,EMP_1032,2026-03,HR,MS Copilot,Active,30,21,117,6.1
+LOG_0199,EMP_1035,2026-03,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0371,EMP_1036,2026-03,R&D,Claude for Work,Active,20,19,205,10.9
+LOG_1378,EMP_1036,2026-03,HR,MS Copilot,Active,30,8,488,23.7
+LOG_0668,EMP_1037,2026-03,Sales,ChatGPT Enterprise,Active,25,9,133,7.5
+LOG_0868,EMP_1037,2026-03,IT,ChatGPT Enterprise,Active,25,11,298,16.5
+LOG_0790,EMP_1040,2026-03,Operations,MS Copilot,Active,30,11,177,10.8
+LOG_0384,EMP_1041,2026-03,IT,ChatGPT Enterprise,Active,25,6,369,17.9
+LOG_0824,EMP_1044,2026-03,Finance,MS Copilot,Active,30,11,153,8.7
+LOG_0540,EMP_1046,2026-03,Finance,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_1026,EMP_1046,2026-03,Sales,Claude for Work,Active,20,7,257,12.2
+LOG_1260,EMP_1049,2026-03,Marketing,ChatGPT Enterprise,Active,25,11,264,12.2
+LOG_1106,EMP_1050,2026-03,R&D,ChatGPT Enterprise,Active,25,9,263,13.4
+LOG_0446,EMP_1051,2026-03,Sales,MS Copilot,Active,30,13,202,10.2
+LOG_0679,EMP_1052,2026-03,Operations,MS Copilot,Suspended,30,0,0,0.0
+LOG_1318,EMP_1052,2026-03,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_1510,EMP_1052,2026-03,Finance,MS Copilot,Active,30,16,270,15.3
+LOG_1254,EMP_1053,2026-03,R&D,MS Copilot,Active,30,13,110,7.1
+LOG_0299,EMP_1054,2026-03,R&D,ChatGPT Enterprise,Active,25,6,494,24.3
+LOG_1902,EMP_1054,2026-03,Operations,Claude for Work,Active,20,20,290,15.0
+LOG_1895,EMP_1058,2026-03,R&D,Claude for Work,Active,20,15,427,21.2
+LOG_0193,EMP_1059,2026-03,R&D,Claude for Work,Active,20,19,395,21.6
+LOG_0522,EMP_1059,2026-03,R&D,Claude for Work,Active,20,15,490,24.8
+LOG_1024,EMP_1059,2026-03,IT,Claude for Work,Active,20,13,264,14.6
+LOG_1762,EMP_1061,2026-03,IT,MS Copilot,Active,30,7,92,4.5
+LOG_1967,EMP_1061,2026-03,R&D,MS Copilot,Active,30,10,178,8.6
+LOG_0414,EMP_1062,2026-03,IT,Claude for Work,Active,20,9,467,23.7
+LOG_1751,EMP_1065,2026-03,Sales,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_1028,EMP_1067,2026-03,Operations,MS Copilot,Active,30,19,230,11.8
+LOG_0233,EMP_1068,2026-03,IT,MS Copilot,Active,30,11,443,23.9
+LOG_1483,EMP_1068,2026-03,Sales,MS Copilot,Active,30,15,64,2.6
+LOG_0267,EMP_1069,2026-03,Sales,Claude for Work,Active,20,21,308,16.9
+LOG_1126,EMP_1070,2026-03,IT,MS Copilot,Active,30,17,410,19.9
+LOG_1901,EMP_1071,2026-03,IT,MS Copilot,Active,30,7,449,22.6
+LOG_0043,EMP_1073,2026-03,Sales,Claude for Work,Active,20,20,398,21.5
+LOG_0466,EMP_1074,2026-03,Sales,ChatGPT Enterprise,Active,25,12,408,19.4
+LOG_1140,EMP_1076,2026-03,Marketing,MS Copilot,Active,30,8,237,13.8
+LOG_0931,EMP_1077,2026-03,R&D,ChatGPT Enterprise,Active,25,8,322,17.9
+LOG_0847,EMP_1078,2026-03,Sales,MS Copilot,Active,30,20,479,24.9
+LOG_1011,EMP_1078,2026-03,R&D,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_0117,EMP_1079,2026-03,Sales,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_0060,EMP_1080,2026-03,R&D,ChatGPT Enterprise,Active,25,8,84,5.5
+LOG_1979,EMP_1081,2026-03,R&D,MS Copilot,Active,30,7,74,3.8
+LOG_0462,EMP_1085,2026-03,Sales,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0796,EMP_1085,2026-03,Finance,Claude for Work,Active,20,16,484,24.1
+LOG_1120,EMP_1086,2026-03,Sales,ChatGPT Enterprise,Active,25,15,347,18.0
+LOG_0633,EMP_1089,2026-03,Marketing,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_0979,EMP_1095,2026-03,Finance,ChatGPT Enterprise,Active,25,8,376,17.8
+LOG_1179,EMP_1095,2026-03,Sales,ChatGPT Enterprise,Active,25,13,373,20.4
+LOG_1295,EMP_1095,2026-03,IT,ChatGPT Enterprise,Active,25,16,197,9.6
+LOG_0653,EMP_1099,2026-03,Sales,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_1021,EMP_1103,2026-03,Sales,Claude for Work,Active,20,18,189,9.5
+LOG_0936,EMP_1106,2026-03,R&D,MS Copilot,Active,30,18,470,22.7
+LOG_1095,EMP_1106,2026-03,Finance,MS Copilot,Active,30,8,258,12.0
+LOG_0092,EMP_1109,2026-03,Finance,Claude for Work,Active,20,6,164,8.0
+LOG_0111,EMP_1109,2026-03,Marketing,ChatGPT Enterprise,Active,25,16,231,12.7
+LOG_0958,EMP_1109,2026-03,R&D,Claude for Work,Active,20,20,311,16.9
+LOG_0596,EMP_1114,2026-03,HR,Claude for Work,Active,20,15,54,4.1
+LOG_1173,EMP_1118,2026-03,R&D,MS Copilot,Active,30,16,105,6.0
+LOG_0718,EMP_1119,2026-03,Finance,ChatGPT Enterprise,Active,25,11,175,8.8
+LOG_0424,EMP_1124,2026-03,Finance,ChatGPT Enterprise,Active,25,9,222,10.2
+LOG_0779,EMP_1129,2026-03,HR,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_1723,EMP_1129,2026-03,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_1321,EMP_1134,2026-03,Finance,MS Copilot,Active,30,17,317,16.4
+LOG_1637,EMP_1134,2026-03,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_1353,EMP_1137,2026-03,R&D,MS Copilot,Active,30,12,107,6.2
+LOG_0986,EMP_1139,2026-03,Marketing,Claude for Work,Active,20,9,295,14.1
+LOG_0334,EMP_1141,2026-03,R&D,MS Copilot,Active,30,10,194,9.9
+LOG_0114,EMP_1146,2026-03,Marketing,ChatGPT Enterprise,Active,25,21,458,24.5
+LOG_0400,EMP_1147,2026-03,Sales,Claude for Work,Active,20,17,115,5.9
+LOG_1113,EMP_1151,2026-03,Sales,Claude for Work,Active,20,10,334,16.7
+LOG_1648,EMP_1153,2026-03,Sales,MS Copilot,Suspended,30,0,0,0.0
+LOG_1926,EMP_1153,2026-03,IT,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_0562,EMP_1154,2026-03,Operations,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_1724,EMP_1154,2026-03,Operations,MS Copilot,Active,30,10,414,19.9
+LOG_0360,EMP_1156,2026-03,R&D,Claude for Work,Active,20,19,114,5.8
+LOG_1497,EMP_1157,2026-03,Finance,MS Copilot,Active,30,11,112,5.7
+LOG_1078,EMP_1163,2026-03,R&D,ChatGPT Enterprise,Active,25,15,412,20.9
+LOG_1539,EMP_1164,2026-03,Sales,Claude for Work,Active,20,15,394,20.6
+LOG_0270,EMP_1167,2026-03,IT,MS Copilot,Active,30,7,318,15.6
+LOG_0994,EMP_1167,2026-03,Marketing,ChatGPT Enterprise,Active,25,18,176,9.9
+LOG_0397,EMP_1170,2026-03,R&D,ChatGPT Enterprise,Active,25,9,409,21.8
+LOG_1769,EMP_1170,2026-03,Operations,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_1213,EMP_1171,2026-03,R&D,ChatGPT Enterprise,Active,25,16,378,19.1
+LOG_0613,EMP_1174,2026-03,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,7,0.0
+LOG_0191,EMP_1176,2026-03,Marketing,Claude for Work,Active,20,8,341,18.2
+LOG_1035,EMP_1176,2026-03,Sales,MS Copilot,Active,30,18,426,21.5
+LOG_1538,EMP_1176,2026-03,Marketing,Claude for Work,Active,20,9,289,13.6
+LOG_0797,EMP_1179,2026-03,HR,Claude for Work,Active,20,6,474,25.3
+LOG_1450,EMP_1186,2026-03,Operations,MS Copilot,Active,30,12,295,16.3
+LOG_1409,EMP_1187,2026-03,R&D,Claude for Work,Active,20,12,147,6.8
+LOG_1250,EMP_1191,2026-03,Sales,MS Copilot,Active,30,5,120,7.1
+LOG_0938,EMP_1192,2026-03,Sales,ChatGPT Enterprise,Active,25,17,243,12.8
+LOG_1404,EMP_1197,2026-03,IT,MS Copilot,Active,30,10,423,21.8
+LOG_1197,EMP_1198,2026-03,R&D,ChatGPT Enterprise,Active,25,6,283,16.1
+LOG_0252,EMP_1199,2026-03,IT,MS Copilot,Active,30,7,157,7.2
+LOG_0042,EMP_1202,2026-03,R&D,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_0778,EMP_1203,2026-03,Operations,ChatGPT Enterprise,Active,25,17,84,4.2
+LOG_1703,EMP_1203,2026-03,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_0186,EMP_1204,2026-03,HR,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_0579,EMP_1204,2026-03,Sales,ChatGPT Enterprise,Active,25,15,354,17.0
+LOG_0906,EMP_1205,2026-03,HR,Claude for Work,Active,20,14,122,7.4
+LOG_1695,EMP_1206,2026-03,HR,Claude for Work,Active,20,18,245,12.4
+LOG_1192,EMP_1208,2026-03,IT,Claude for Work,Active,20,11,282,13.8
+LOG_1079,EMP_1209,2026-03,R&D,Claude for Work,Active,20,19,274,14.7
+LOG_1305,EMP_1209,2026-03,Sales,Claude for Work,Active,20,16,408,20.6
+LOG_0098,EMP_1210,2026-03,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,0,0,0.0
+LOG_0407,EMP_1211,2026-03,Sales,Claude for Work,Active,20,7,255,14.7
+LOG_1480,EMP_1211,2026-03,Sales,MS Copilot,Provisioned (Inactive),30,1,1,0.0
+LOG_0224,EMP_1212,2026-03,Marketing,MS Copilot,Active,30,16,404,22.0
+LOG_0621,EMP_1212,2026-03,HR,Claude for Work,Active,20,17,70,3.1
+LOG_1306,EMP_1212,2026-03,R&D,Claude for Work,Active,20,21,245,12.5
+LOG_1416,EMP_1216,2026-03,Sales,Claude for Work,Active,20,5,284,15.3
+LOG_0237,EMP_1218,2026-03,IT,Claude for Work,Provisioned (Inactive),20,0,7,0.0
+LOG_0682,EMP_1224,2026-03,IT,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_0346,EMP_1225,2026-03,Operations,ChatGPT Enterprise,Active,25,6,266,14.2
+LOG_0213,EMP_1226,2026-03,Marketing,ChatGPT Enterprise,Active,25,18,211,10.8
+LOG_1807,EMP_1227,2026-03,R&D,MS Copilot,Suspended,30,0,0,0.0
+LOG_1881,EMP_1228,2026-03,Operations,MS Copilot,Active,30,10,488,25.4
+LOG_0239,EMP_1230,2026-03,R&D,MS Copilot,Active,30,15,386,19.8
+LOG_0367,EMP_1230,2026-03,HR,MS Copilot,Active,30,10,351,18.7
+LOG_0083,EMP_1231,2026-03,HR,ChatGPT Enterprise,Active,25,20,390,19.9
+LOG_0669,EMP_1231,2026-03,R&D,ChatGPT Enterprise,Active,25,10,460,24.3
+LOG_1029,EMP_1233,2026-03,IT,Claude for Work,Active,20,14,56,3.7
+LOG_1129,EMP_1233,2026-03,Finance,MS Copilot,Active,30,10,63,5.1
+LOG_1664,EMP_1234,2026-03,R&D,ChatGPT Enterprise,Active,25,12,219,12.4
+LOG_1909,EMP_1234,2026-03,Sales,MS Copilot,Active,30,21,85,5.2
+LOG_0231,EMP_1237,2026-03,Sales,Claude for Work,Active,20,10,427,22.5
+LOG_0304,EMP_1238,2026-03,IT,Claude for Work,Active,20,8,58,2.5
+LOG_0970,EMP_1244,2026-03,IT,Claude for Work,Active,20,8,71,3.6
+LOG_0870,EMP_1247,2026-03,Sales,ChatGPT Enterprise,Active,25,21,278,14.4
+LOG_1259,EMP_1247,2026-03,Sales,MS Copilot,Active,30,10,456,23.1
+LOG_0620,EMP_1248,2026-03,R&D,Claude for Work,Active,20,11,102,6.6
+LOG_1996,EMP_1249,2026-03,HR,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_0154,EMP_1250,2026-03,HR,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_0318,EMP_1250,2026-03,HR,MS Copilot,Active,30,14,63,2.4
+LOG_1307,EMP_1250,2026-03,Sales,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1631,EMP_1250,2026-03,Sales,ChatGPT Enterprise,Active,25,13,111,7.3
+LOG_1177,EMP_1251,2026-03,IT,ChatGPT Enterprise,Active,25,10,90,3.7
+LOG_0122,EMP_1257,2026-03,R&D,Claude for Work,Active,20,12,235,11.4
+LOG_0702,EMP_1260,2026-03,IT,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_1442,EMP_1261,2026-03,R&D,ChatGPT Enterprise,Active,25,15,392,19.4
+LOG_0884,EMP_1263,2026-03,HR,MS Copilot,Provisioned (Inactive),30,1,6,0.0
+LOG_1434,EMP_1264,2026-03,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,2,0.0
+LOG_0392,EMP_1265,2026-03,Operations,MS Copilot,Active,30,21,340,18.2
+LOG_0817,EMP_1265,2026-03,HR,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_0909,EMP_1265,2026-03,IT,ChatGPT Enterprise,Active,25,6,400,20.1
+LOG_0556,EMP_1269,2026-03,R&D,Claude for Work,Active,20,21,241,12.6
+LOG_0838,EMP_1269,2026-03,IT,Claude for Work,Active,20,15,326,17.2
+LOG_0054,EMP_1270,2026-03,Sales,Claude for Work,Active,20,7,257,14.8
+LOG_0723,EMP_1270,2026-03,R&D,ChatGPT Enterprise,Active,25,7,127,7.5
+LOG_0915,EMP_1272,2026-03,R&D,Claude for Work,Active,20,8,140,8.8
+LOG_0019,EMP_1274,2026-03,Sales,MS Copilot,Active,30,13,393,19.8
+LOG_0256,EMP_1275,2026-03,R&D,ChatGPT Enterprise,Active,25,6,463,22.2
+LOG_0434,EMP_1275,2026-03,HR,MS Copilot,Active,30,17,249,11.7
+LOG_0383,EMP_1276,2026-03,IT,ChatGPT Enterprise,Active,25,15,187,9.1
+LOG_1933,EMP_1277,2026-03,R&D,MS Copilot,Active,30,13,357,19.1
+LOG_1237,EMP_1278,2026-03,Marketing,Claude for Work,Active,20,9,446,23.2
+LOG_1317,EMP_1279,2026-03,Sales,MS Copilot,Active,30,8,281,13.7
+LOG_1116,EMP_1281,2026-03,R&D,MS Copilot,Active,30,11,271,15.4
+LOG_1075,EMP_1284,2026-03,HR,Claude for Work,Suspended,20,0,0,0.0
+LOG_1508,EMP_1284,2026-03,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,4,0.0
+LOG_1085,EMP_1285,2026-03,Marketing,ChatGPT Enterprise,Active,25,18,371,20.4
+LOG_1191,EMP_1285,2026-03,Sales,ChatGPT Enterprise,Active,25,12,206,10.7
+LOG_1248,EMP_1285,2026-03,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_0875,EMP_1287,2026-03,Operations,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1888,EMP_1287,2026-03,R&D,ChatGPT Enterprise,Active,25,20,209,9.8
+LOG_1145,EMP_1289,2026-03,Finance,ChatGPT Enterprise,Active,25,11,345,17.1
+LOG_1766,EMP_1291,2026-03,R&D,ChatGPT Enterprise,Active,25,19,143,8.6
+LOG_1674,EMP_1292,2026-03,IT,Claude for Work,Active,20,17,107,6.1
+LOG_1235,EMP_1298,2026-03,R&D,Claude for Work,Active,20,6,176,9.8
+LOG_0529,EMP_1300,2026-03,Marketing,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1707,EMP_1300,2026-03,Sales,MS Copilot,Active,30,19,318,16.4
+LOG_1274,EMP_1303,2026-03,IT,MS Copilot,Provisioned (Inactive),30,0,8,0.0
+LOG_0052,EMP_1305,2026-03,Sales,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_0752,EMP_1305,2026-03,Operations,MS Copilot,Active,30,13,286,15.2
+LOG_1060,EMP_1306,2026-03,HR,MS Copilot,Active,30,20,159,8.3
+LOG_0795,EMP_1308,2026-03,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_0065,EMP_1311,2026-03,R&D,Claude for Work,Active,20,7,409,19.7
+LOG_1920,EMP_1311,2026-03,Sales,ChatGPT Enterprise,Active,25,9,271,14.5
+LOG_0683,EMP_1312,2026-03,Finance,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_0717,EMP_1312,2026-03,R&D,MS Copilot,Active,30,19,145,6.5
+LOG_1057,EMP_1314,2026-03,HR,Claude for Work,Suspended,20,0,0,0.0
+LOG_0863,EMP_1316,2026-03,HR,Claude for Work,Active,20,14,362,19.2
+LOG_1286,EMP_1316,2026-03,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_0242,EMP_1320,2026-03,R&D,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_0028,EMP_1325,2026-03,IT,ChatGPT Enterprise,Active,25,8,62,2.3
+LOG_0297,EMP_1331,2026-03,R&D,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_0988,EMP_1331,2026-03,Operations,MS Copilot,Active,30,6,61,3.0
+LOG_1574,EMP_1332,2026-03,Finance,Claude for Work,Active,20,15,110,5.2
+LOG_1848,EMP_1332,2026-03,R&D,ChatGPT Enterprise,Active,25,20,262,14.2
+LOG_1370,EMP_1335,2026-03,R&D,MS Copilot,Active,30,21,292,14.3
+LOG_0130,EMP_1336,2026-03,R&D,MS Copilot,Active,30,20,360,19.6
+LOG_1132,EMP_1337,2026-03,IT,Claude for Work,Active,20,20,491,23.7
+LOG_1812,EMP_1338,2026-03,IT,ChatGPT Enterprise,Active,25,5,338,16.5
+LOG_0206,EMP_1340,2026-03,R&D,MS Copilot,Active,30,21,133,7.0
+LOG_0626,EMP_1341,2026-03,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_1051,EMP_1344,2026-03,Finance,ChatGPT Enterprise,Provisioned (Inactive),25,0,9,0.0
+LOG_1457,EMP_1344,2026-03,R&D,MS Copilot,Active,30,18,128,6.9
+LOG_1938,EMP_1345,2026-03,Marketing,Claude for Work,Active,20,12,125,5.7
+LOG_0661,EMP_1348,2026-03,IT,Claude for Work,Active,20,12,442,21.8
+LOG_0842,EMP_1348,2026-03,Sales,ChatGPT Enterprise,Active,25,20,466,24.1
+LOG_1374,EMP_1348,2026-03,R&D,MS Copilot,Provisioned (Inactive),30,0,0,0.0
+LOG_0565,EMP_1351,2026-03,HR,ChatGPT Enterprise,Active,25,19,461,23.7
+LOG_0381,EMP_1352,2026-03,IT,MS Copilot,Active,30,9,224,10.9
+LOG_0480,EMP_1353,2026-03,R&D,Claude for Work,Provisioned (Inactive),20,0,4,0.0
+LOG_0787,EMP_1354,2026-03,IT,MS Copilot,Active,30,19,338,17.2
+LOG_1377,EMP_1355,2026-03,HR,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0741,EMP_1356,2026-03,R&D,ChatGPT Enterprise,Active,25,16,120,5.8
+LOG_0772,EMP_1356,2026-03,HR,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_1617,EMP_1356,2026-03,R&D,MS Copilot,Provisioned (Inactive),30,0,8,0.0
+LOG_0281,EMP_1358,2026-03,Operations,MS Copilot,Active,30,10,237,11.3
+LOG_1809,EMP_1359,2026-03,IT,ChatGPT Enterprise,Active,25,11,146,8.9
+LOG_1612,EMP_1360,2026-03,Marketing,Claude for Work,Active,20,9,386,18.3
+LOG_0441,EMP_1361,2026-03,IT,Claude for Work,Active,20,8,431,21.3
+LOG_0566,EMP_1364,2026-03,Operations,MS Copilot,Active,30,19,90,6.3
+LOG_1816,EMP_1368,2026-03,HR,MS Copilot,Active,30,11,161,7.3
+LOG_1790,EMP_1372,2026-03,IT,ChatGPT Enterprise,Active,25,8,128,5.7
+LOG_1598,EMP_1375,2026-03,Marketing,ChatGPT Enterprise,Active,25,8,101,5.7
+LOG_1691,EMP_1379,2026-03,IT,MS Copilot,Active,30,13,171,8.1
+LOG_0427,EMP_1382,2026-03,Marketing,Claude for Work,Active,20,13,270,13.7
+LOG_1107,EMP_1389,2026-03,R&D,Claude for Work,Active,20,20,433,23.4
+LOG_1861,EMP_1392,2026-03,Sales,Claude for Work,Active,20,6,414,21.6
+LOG_1251,EMP_1395,2026-03,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_0933,EMP_1396,2026-03,Marketing,ChatGPT Enterprise,Active,25,7,386,20.2
+LOG_1687,EMP_1396,2026-03,IT,Claude for Work,Active,20,8,259,13.2
+LOG_1205,EMP_1400,2026-03,Marketing,ChatGPT Enterprise,Active,25,7,142,7.0
+LOG_1666,EMP_1400,2026-03,Marketing,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_0211,EMP_1402,2026-03,HR,MS Copilot,Active,30,21,163,8.6
+LOG_1774,EMP_1402,2026-03,Sales,MS Copilot,Active,30,21,222,12.3
+LOG_1356,EMP_1403,2026-03,R&D,Claude for Work,Provisioned (Inactive),20,0,7,0.0
+LOG_1233,EMP_1404,2026-03,Sales,MS Copilot,Active,30,7,139,7.5
+LOG_0321,EMP_1405,2026-03,R&D,ChatGPT Enterprise,Active,25,16,131,5.6
+LOG_1573,EMP_1405,2026-03,Operations,MS Copilot,Active,30,11,151,7.6
+LOG_0215,EMP_1406,2026-03,IT,Claude for Work,Active,20,12,103,5.2
+LOG_1651,EMP_1409,2026-03,R&D,Claude for Work,Active,20,15,166,8.2
+LOG_1852,EMP_1410,2026-03,IT,Claude for Work,Active,20,7,398,20.4
+LOG_1923,EMP_1412,2026-03,Marketing,ChatGPT Enterprise,Active,25,9,270,14.8
+LOG_0095,EMP_1413,2026-03,Sales,MS Copilot,Provisioned (Inactive),30,1,2,0.0
+LOG_1027,EMP_1414,2026-03,Operations,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_1522,EMP_1420,2026-03,R&D,Claude for Work,Active,20,21,254,13.4
+LOG_0839,EMP_1421,2026-03,Sales,ChatGPT Enterprise,Active,25,13,231,11.4
+LOG_0405,EMP_1422,2026-03,HR,ChatGPT Enterprise,Active,25,14,207,11.5
+LOG_1352,EMP_1422,2026-03,R&D,MS Copilot,Active,30,11,369,18.5
+LOG_1725,EMP_1422,2026-03,R&D,Claude for Work,Active,20,6,241,12.8
+LOG_0156,EMP_1424,2026-03,Sales,Claude for Work,Active,20,7,160,9.5
+LOG_1959,EMP_1424,2026-03,Marketing,Claude for Work,Active,20,10,367,20.2
+LOG_0645,EMP_1425,2026-03,Marketing,Claude for Work,Suspended,20,0,0,0.0
+LOG_0143,EMP_1426,2026-03,HR,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_0490,EMP_1426,2026-03,Marketing,Claude for Work,Active,20,19,481,25.9
+LOG_0481,EMP_1432,2026-03,HR,ChatGPT Enterprise,Active,25,9,405,19.7
+LOG_1629,EMP_1432,2026-03,Sales,MS Copilot,Active,30,13,439,22.7
+LOG_1872,EMP_1434,2026-03,IT,MS Copilot,Active,30,20,64,2.4
+LOG_0311,EMP_1435,2026-03,Sales,MS Copilot,Provisioned (Inactive),30,1,5,0.0
+LOG_0728,EMP_1435,2026-03,R&D,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_1684,EMP_1439,2026-03,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_1568,EMP_1440,2026-03,Sales,MS Copilot,Active,30,8,277,14.5
+LOG_0433,EMP_1443,2026-03,IT,Claude for Work,Active,20,17,118,7.1
+LOG_0591,EMP_1444,2026-03,Sales,Claude for Work,Active,20,16,70,5.4
+LOG_1692,EMP_1444,2026-03,IT,ChatGPT Enterprise,Active,25,20,58,4.6
+LOG_1043,EMP_1445,2026-03,IT,ChatGPT Enterprise,Active,25,16,296,14.5
+LOG_1873,EMP_1445,2026-03,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_0934,EMP_1446,2026-03,R&D,Claude for Work,Active,20,20,93,6.1
+LOG_0413,EMP_1450,2026-03,R&D,ChatGPT Enterprise,Active,25,10,209,10.1
+LOG_0885,EMP_1450,2026-03,HR,ChatGPT Enterprise,Active,25,21,335,18.7
+LOG_1696,EMP_1450,2026-03,Sales,MS Copilot,Active,30,14,405,21.0
+LOG_0977,EMP_1451,2026-03,R&D,MS Copilot,Active,30,21,401,21.6
+LOG_1105,EMP_1451,2026-03,R&D,ChatGPT Enterprise,Active,25,10,244,12.1
+LOG_1600,EMP_1451,2026-03,HR,ChatGPT Enterprise,Active,25,13,315,16.1
+LOG_1919,EMP_1451,2026-03,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,4,0.0
+LOG_0733,EMP_1452,2026-03,Sales,MS Copilot,Active,30,9,332,16.8
+LOG_1527,EMP_1452,2026-03,Sales,ChatGPT Enterprise,Active,25,5,105,6.5
+LOG_1792,EMP_1454,2026-03,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_0784,EMP_1455,2026-03,Finance,ChatGPT Enterprise,Active,25,14,164,7.9
+LOG_0785,EMP_1458,2026-03,HR,ChatGPT Enterprise,Active,25,18,216,10.0
+LOG_0238,EMP_1459,2026-03,Operations,Claude for Work,Active,20,5,299,14.0
+LOG_0476,EMP_1461,2026-03,Operations,MS Copilot,Active,30,11,186,11.2
+LOG_0472,EMP_1467,2026-03,HR,MS Copilot,Active,30,8,399,19.9
+LOG_0393,EMP_1469,2026-03,HR,Claude for Work,Active,20,16,491,26.4
+LOG_0639,EMP_1471,2026-03,R&D,MS Copilot,Suspended,30,0,0,0.0
+LOG_1255,EMP_1471,2026-03,Marketing,ChatGPT Enterprise,Active,25,6,154,8.5
+LOG_1681,EMP_1471,2026-03,Finance,MS Copilot,Active,30,19,248,11.7
+LOG_1006,EMP_1472,2026-03,Sales,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_0421,EMP_1477,2026-03,R&D,MS Copilot,Active,30,18,278,14.1
+LOG_1227,EMP_1482,2026-03,Finance,Claude for Work,Active,20,18,303,15.1
+LOG_1613,EMP_1482,2026-03,R&D,MS Copilot,Active,30,15,436,21.0
+LOG_0076,EMP_1484,2026-03,R&D,Claude for Work,Active,20,9,166,7.5
+LOG_0419,EMP_1484,2026-03,R&D,MS Copilot,Active,30,8,173,10.2
+LOG_1346,EMP_1486,2026-03,R&D,ChatGPT Enterprise,Active,25,21,375,20.5
+LOG_1477,EMP_1492,2026-03,Finance,ChatGPT Enterprise,Active,25,16,179,9.8
+LOG_0302,EMP_1494,2026-03,HR,MS Copilot,Active,30,16,230,13.2
+LOG_1118,EMP_1494,2026-03,IT,ChatGPT Enterprise,Active,25,8,84,5.8
+LOG_1645,EMP_1494,2026-03,Sales,Claude for Work,Active,20,7,314,17.1
+LOG_1777,EMP_1494,2026-03,IT,ChatGPT Enterprise,Active,25,20,428,22.4
+LOG_1642,EMP_1497,2026-03,Marketing,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_1820,EMP_1498,2026-03,R&D,ChatGPT Enterprise,Active,25,10,66,4.6
+LOG_0460,EMP_1500,2026-03,IT,MS Copilot,Active,30,11,268,13.0
+LOG_0548,EMP_1001,2026-04,IT,MS Copilot,Active,30,8,360,18.5
+LOG_0743,EMP_1002,2026-04,IT,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0161,EMP_1004,2026-04,Sales,ChatGPT Enterprise,Active,25,6,160,9.2
+LOG_1811,EMP_1004,2026-04,R&D,Claude for Work,Provisioned (Inactive),20,1,9,0.0
+LOG_0316,EMP_1005,2026-04,Operations,ChatGPT Enterprise,Active,25,19,300,15.5
+LOG_1001,EMP_1005,2026-04,Marketing,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_0762,EMP_1010,2026-04,Marketing,Claude for Work,Active,20,18,313,14.9
+LOG_0008,EMP_1013,2026-04,Operations,Claude for Work,Active,20,9,356,18.8
+LOG_0602,EMP_1013,2026-04,R&D,Claude for Work,Active,20,19,309,16.9
+LOG_1226,EMP_1013,2026-04,R&D,Claude for Work,Active,20,9,275,14.6
+LOG_1855,EMP_1014,2026-04,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_0809,EMP_1016,2026-04,IT,ChatGPT Enterprise,Active,25,11,141,6.6
+LOG_0456,EMP_1018,2026-04,IT,ChatGPT Enterprise,Active,25,11,157,8.8
+LOG_0391,EMP_1020,2026-04,IT,ChatGPT Enterprise,Active,25,7,391,20.6
+LOG_1092,EMP_1020,2026-04,Sales,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1803,EMP_1024,2026-04,IT,Claude for Work,Active,20,9,247,12.3
+LOG_0274,EMP_1026,2026-04,IT,Claude for Work,Active,20,19,87,4.1
+LOG_1301,EMP_1027,2026-04,Operations,ChatGPT Enterprise,Active,25,8,216,12.7
+LOG_1870,EMP_1027,2026-04,IT,Claude for Work,Active,20,10,466,24.0
+LOG_0628,EMP_1028,2026-04,Marketing,ChatGPT Enterprise,Active,25,21,128,5.7
+LOG_0667,EMP_1028,2026-04,Operations,ChatGPT Enterprise,Active,25,19,208,11.5
+LOG_1429,EMP_1028,2026-04,Marketing,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_0088,EMP_1030,2026-04,Sales,MS Copilot,Provisioned (Inactive),30,0,4,0.0
+LOG_0361,EMP_1030,2026-04,R&D,Claude for Work,Active,20,5,354,18.3
+LOG_0587,EMP_1030,2026-04,IT,MS Copilot,Active,30,21,158,9.8
+LOG_1485,EMP_1031,2026-04,Finance,Claude for Work,Active,20,12,58,2.5
+LOG_1406,EMP_1036,2026-04,Finance,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_0841,EMP_1037,2026-04,Marketing,ChatGPT Enterprise,Active,25,19,258,14.4
+LOG_1034,EMP_1037,2026-04,R&D,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_1441,EMP_1039,2026-04,Sales,Claude for Work,Active,20,6,265,15.1
+LOG_0616,EMP_1043,2026-04,IT,Claude for Work,Active,20,17,110,4.8
+LOG_0854,EMP_1047,2026-04,R&D,Claude for Work,Active,20,10,265,12.6
+LOG_1194,EMP_1047,2026-04,R&D,ChatGPT Enterprise,Active,25,8,302,15.3
+LOG_0495,EMP_1049,2026-04,HR,MS Copilot,Active,30,6,77,5.0
+LOG_0138,EMP_1051,2026-04,R&D,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_1278,EMP_1052,2026-04,R&D,MS Copilot,Active,30,5,120,6.0
+LOG_0982,EMP_1054,2026-04,IT,Claude for Work,Active,20,15,345,16.5
+LOG_0652,EMP_1058,2026-04,HR,Claude for Work,Active,20,20,224,10.9
+LOG_1314,EMP_1058,2026-04,R&D,MS Copilot,Active,30,8,201,11.9
+LOG_0818,EMP_1060,2026-04,R&D,ChatGPT Enterprise,Active,25,11,327,15.5
+LOG_0205,EMP_1065,2026-04,Operations,ChatGPT Enterprise,Active,25,15,199,9.6
+LOG_0835,EMP_1066,2026-04,R&D,ChatGPT Enterprise,Active,25,9,100,5.3
+LOG_1355,EMP_1066,2026-04,Marketing,Claude for Work,Active,20,8,133,6.2
+LOG_0725,EMP_1070,2026-04,Finance,MS Copilot,Active,30,21,217,10.0
+LOG_1556,EMP_1072,2026-04,IT,Claude for Work,Active,20,21,367,18.8
+LOG_1164,EMP_1073,2026-04,R&D,MS Copilot,Active,30,17,440,21.8
+LOG_0425,EMP_1074,2026-04,R&D,ChatGPT Enterprise,Active,25,15,240,12.5
+LOG_1022,EMP_1076,2026-04,Operations,Claude for Work,Active,20,20,426,23.2
+LOG_0278,EMP_1078,2026-04,HR,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_0856,EMP_1078,2026-04,Operations,Claude for Work,Active,20,12,444,22.2
+LOG_1185,EMP_1078,2026-04,HR,Claude for Work,Active,20,18,141,7.9
+LOG_0150,EMP_1079,2026-04,Finance,MS Copilot,Active,30,17,460,22.1
+LOG_1267,EMP_1081,2026-04,R&D,MS Copilot,Active,30,19,200,11.9
+LOG_1298,EMP_1085,2026-04,Marketing,MS Copilot,Active,30,21,131,8.2
+LOG_0855,EMP_1086,2026-04,Sales,Claude for Work,Active,20,7,342,18.4
+LOG_1330,EMP_1086,2026-04,Finance,Claude for Work,Active,20,10,423,20.4
+LOG_0033,EMP_1087,2026-04,Sales,Claude for Work,Active,20,9,274,13.1
+LOG_1225,EMP_1092,2026-04,Finance,Claude for Work,Active,20,11,281,15.9
+LOG_0773,EMP_1093,2026-04,Marketing,ChatGPT Enterprise,Active,25,19,133,7.0
+LOG_1270,EMP_1094,2026-04,Operations,ChatGPT Enterprise,Active,25,16,166,8.3
+LOG_0194,EMP_1097,2026-04,Sales,ChatGPT Enterprise,Active,25,5,160,9.2
+LOG_0023,EMP_1098,2026-04,IT,ChatGPT Enterprise,Active,25,16,409,20.3
+LOG_0225,EMP_1099,2026-04,Marketing,Claude for Work,Active,20,14,207,10.8
+LOG_0897,EMP_1099,2026-04,Operations,Claude for Work,Active,20,11,205,11.0
+LOG_1208,EMP_1100,2026-04,Sales,Claude for Work,Active,20,6,218,12.4
+LOG_1903,EMP_1100,2026-04,Finance,ChatGPT Enterprise,Active,25,7,333,18.3
+LOG_1224,EMP_1102,2026-04,IT,MS Copilot,Active,30,6,106,4.5
+LOG_1779,EMP_1102,2026-04,Sales,MS Copilot,Active,30,17,324,17.3
+LOG_1819,EMP_1102,2026-04,R&D,MS Copilot,Active,30,5,307,16.7
+LOG_1563,EMP_1103,2026-04,Marketing,ChatGPT Enterprise,Active,25,19,311,14.9
+LOG_0363,EMP_1108,2026-04,IT,MS Copilot,Provisioned (Inactive),30,0,2,0.0
+LOG_0139,EMP_1109,2026-04,Finance,MS Copilot,Provisioned (Inactive),30,1,1,0.0
+LOG_1064,EMP_1111,2026-04,Operations,MS Copilot,Active,30,19,186,9.5
+LOG_0375,EMP_1115,2026-04,Operations,MS Copilot,Active,30,11,359,18.6
+LOG_0599,EMP_1115,2026-04,Finance,ChatGPT Enterprise,Active,25,8,151,8.1
+LOG_0923,EMP_1116,2026-04,R&D,Claude for Work,Active,20,5,298,15.6
+LOG_0086,EMP_1117,2026-04,IT,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_1832,EMP_1118,2026-04,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_1476,EMP_1121,2026-04,Sales,MS Copilot,Active,30,15,150,7.1
+LOG_0962,EMP_1122,2026-04,Finance,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_0754,EMP_1123,2026-04,Marketing,Claude for Work,Active,20,19,320,17.5
+LOG_1529,EMP_1125,2026-04,IT,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_0232,EMP_1127,2026-04,Sales,MS Copilot,Active,30,10,268,14.2
+LOG_1509,EMP_1127,2026-04,Operations,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_0493,EMP_1128,2026-04,Operations,MS Copilot,Active,30,13,210,10.0
+LOG_0474,EMP_1130,2026-04,Marketing,ChatGPT Enterprise,Active,25,17,210,10.8
+LOG_0018,EMP_1135,2026-04,Operations,ChatGPT Enterprise,Active,25,17,90,4.4
+LOG_0861,EMP_1135,2026-04,IT,Claude for Work,Provisioned (Inactive),20,0,5,0.0
+LOG_1618,EMP_1135,2026-04,R&D,Claude for Work,Active,20,12,94,4.0
+LOG_1969,EMP_1135,2026-04,Sales,ChatGPT Enterprise,Active,25,14,361,20.0
+LOG_1332,EMP_1136,2026-04,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0305,EMP_1137,2026-04,HR,ChatGPT Enterprise,Active,25,6,393,19.9
+LOG_1842,EMP_1137,2026-04,Sales,ChatGPT Enterprise,Active,25,17,494,23.9
+LOG_0959,EMP_1138,2026-04,R&D,MS Copilot,Active,30,14,125,6.3
+LOG_0852,EMP_1140,2026-04,Finance,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_1721,EMP_1140,2026-04,IT,ChatGPT Enterprise,Active,25,14,284,15.8
+LOG_0900,EMP_1143,2026-04,HR,ChatGPT Enterprise,Active,25,21,154,7.7
+LOG_1329,EMP_1143,2026-04,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0336,EMP_1144,2026-04,Marketing,Claude for Work,Active,20,17,456,23.2
+LOG_0345,EMP_1145,2026-04,Sales,MS Copilot,Active,30,16,325,18.2
+LOG_1398,EMP_1145,2026-04,Marketing,Claude for Work,Active,20,16,78,5.3
+LOG_1939,EMP_1146,2026-04,Sales,Claude for Work,Active,20,16,368,19.8
+LOG_0898,EMP_1147,2026-04,IT,ChatGPT Enterprise,Active,25,6,87,6.2
+LOG_0865,EMP_1148,2026-04,IT,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_0792,EMP_1150,2026-04,Operations,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0064,EMP_1152,2026-04,Operations,MS Copilot,Active,30,5,305,15.7
+LOG_0479,EMP_1153,2026-04,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,2,0.0
+LOG_0916,EMP_1153,2026-04,Finance,ChatGPT Enterprise,Active,25,7,89,4.6
+LOG_0666,EMP_1155,2026-04,R&D,ChatGPT Enterprise,Active,25,15,370,18.5
+LOG_0853,EMP_1155,2026-04,IT,MS Copilot,Provisioned (Inactive),30,0,9,0.0
+LOG_1231,EMP_1155,2026-04,IT,MS Copilot,Active,30,20,370,17.8
+LOG_1368,EMP_1156,2026-04,R&D,ChatGPT Enterprise,Active,25,17,498,23.9
+LOG_1787,EMP_1156,2026-04,Sales,Claude for Work,Active,20,8,360,18.1
+LOG_0919,EMP_1157,2026-04,IT,ChatGPT Enterprise,Active,25,20,51,3.8
+LOG_1558,EMP_1158,2026-04,Operations,ChatGPT Enterprise,Active,25,21,364,18.0
+LOG_0593,EMP_1159,2026-04,HR,ChatGPT Enterprise,Active,25,21,148,9.0
+LOG_0235,EMP_1162,2026-04,Operations,Claude for Work,Active,20,8,420,20.7
+LOG_1067,EMP_1163,2026-04,R&D,Claude for Work,Active,20,19,387,20.4
+LOG_1934,EMP_1165,2026-04,R&D,Claude for Work,Active,20,12,120,7.4
+LOG_0518,EMP_1167,2026-04,Operations,Claude for Work,Active,20,13,421,22.8
+LOG_1422,EMP_1167,2026-04,Operations,MS Copilot,Active,30,7,447,23.0
+LOG_0187,EMP_1169,2026-04,Marketing,Claude for Work,Active,20,5,303,14.8
+LOG_0327,EMP_1169,2026-04,HR,ChatGPT Enterprise,Active,25,13,469,22.5
+LOG_0858,EMP_1172,2026-04,R&D,Claude for Work,Active,20,8,150,7.0
+LOG_0914,EMP_1172,2026-04,IT,ChatGPT Enterprise,Active,25,9,119,7.7
+LOG_0770,EMP_1173,2026-04,Sales,ChatGPT Enterprise,Active,25,5,360,19.1
+LOG_0326,EMP_1176,2026-04,Marketing,Claude for Work,Provisioned (Inactive),20,1,7,0.0
+LOG_1471,EMP_1177,2026-04,HR,MS Copilot,Active,30,20,73,5.5
+LOG_0484,EMP_1183,2026-04,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,3,0.0
+LOG_1496,EMP_1183,2026-04,Finance,MS Copilot,Active,30,8,149,8.8
+LOG_1544,EMP_1183,2026-04,Finance,ChatGPT Enterprise,Active,25,20,194,10.7
+LOG_1976,EMP_1183,2026-04,Operations,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_0813,EMP_1187,2026-04,R&D,MS Copilot,Active,30,12,286,13.9
+LOG_0834,EMP_1188,2026-04,IT,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_1456,EMP_1190,2026-04,Finance,MS Copilot,Active,30,8,139,6.1
+LOG_1012,EMP_1191,2026-04,Operations,ChatGPT Enterprise,Active,25,15,190,10.5
+LOG_0436,EMP_1193,2026-04,HR,Claude for Work,Active,20,18,277,13.9
+LOG_1854,EMP_1194,2026-04,Sales,MS Copilot,Provisioned (Inactive),30,0,2,0.0
+LOG_1633,EMP_1198,2026-04,Sales,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_1284,EMP_1200,2026-04,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_1175,EMP_1203,2026-04,Sales,Claude for Work,Active,20,6,176,8.1
+LOG_1351,EMP_1203,2026-04,HR,MS Copilot,Active,30,10,223,13.0
+LOG_1662,EMP_1203,2026-04,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_0648,EMP_1205,2026-04,HR,ChatGPT Enterprise,Active,25,14,95,4.5
+LOG_0641,EMP_1207,2026-04,Marketing,ChatGPT Enterprise,Active,25,11,62,3.3
+LOG_0532,EMP_1208,2026-04,R&D,ChatGPT Enterprise,Active,25,18,133,5.7
+LOG_0467,EMP_1210,2026-04,IT,MS Copilot,Active,30,17,69,3.7
+LOG_1134,EMP_1210,2026-04,R&D,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_0642,EMP_1213,2026-04,Finance,Claude for Work,Provisioned (Inactive),20,1,8,0.0
+LOG_0880,EMP_1214,2026-04,IT,ChatGPT Enterprise,Active,25,17,386,18.8
+LOG_0078,EMP_1216,2026-04,R&D,Claude for Work,Active,20,20,138,7.9
+LOG_1052,EMP_1217,2026-04,R&D,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1268,EMP_1218,2026-04,HR,ChatGPT Enterprise,Active,25,9,382,20.1
+LOG_0046,EMP_1219,2026-04,Operations,ChatGPT Enterprise,Active,25,14,148,7.1
+LOG_1776,EMP_1219,2026-04,Finance,ChatGPT Enterprise,Active,25,10,134,7.2
+LOG_0574,EMP_1220,2026-04,Finance,Claude for Work,Active,20,16,403,20.3
+LOG_0799,EMP_1222,2026-04,R&D,ChatGPT Enterprise,Active,25,10,253,12.2
+LOG_0721,EMP_1225,2026-04,IT,Claude for Work,Active,20,5,386,19.4
+LOG_0410,EMP_1226,2026-04,Finance,ChatGPT Enterprise,Active,25,7,474,25.2
+LOG_1706,EMP_1228,2026-04,HR,ChatGPT Enterprise,Active,25,5,418,21.6
+LOG_1880,EMP_1229,2026-04,IT,ChatGPT Enterprise,Active,25,5,309,16.3
+LOG_0368,EMP_1240,2026-04,Operations,Claude for Work,Active,20,15,385,20.2
+LOG_0094,EMP_1242,2026-04,Marketing,Claude for Work,Provisioned (Inactive),20,0,3,0.0
+LOG_0921,EMP_1242,2026-04,Marketing,MS Copilot,Active,30,13,152,9.5
+LOG_1081,EMP_1242,2026-04,Sales,MS Copilot,Active,30,20,389,20.5
+LOG_1893,EMP_1242,2026-04,Sales,Claude for Work,Active,20,13,440,23.4
+LOG_0677,EMP_1243,2026-04,IT,ChatGPT Enterprise,Active,25,10,309,16.9
+LOG_1158,EMP_1243,2026-04,Sales,Claude for Work,Active,20,5,149,9.3
+LOG_1985,EMP_1243,2026-04,Marketing,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_1531,EMP_1245,2026-04,IT,ChatGPT Enterprise,Active,25,11,445,21.3
+LOG_1936,EMP_1245,2026-04,Marketing,ChatGPT Enterprise,Active,25,19,59,3.6
+LOG_1914,EMP_1247,2026-04,R&D,ChatGPT Enterprise,Active,25,16,222,12.0
+LOG_1122,EMP_1250,2026-04,HR,MS Copilot,Provisioned (Inactive),30,1,2,0.0
+LOG_0659,EMP_1252,2026-04,Marketing,MS Copilot,Active,30,8,153,6.8
+LOG_1207,EMP_1253,2026-04,IT,MS Copilot,Active,30,18,63,4.2
+LOG_1823,EMP_1254,2026-04,IT,MS Copilot,Active,30,5,460,23.5
+LOG_0503,EMP_1256,2026-04,Sales,ChatGPT Enterprise,Active,25,18,460,24.8
+LOG_1304,EMP_1258,2026-04,R&D,ChatGPT Enterprise,Active,25,16,155,7.7
+LOG_0761,EMP_1259,2026-04,Operations,Claude for Work,Active,20,18,436,22.7
+LOG_1236,EMP_1259,2026-04,Operations,ChatGPT Enterprise,Active,25,20,200,10.7
+LOG_1401,EMP_1260,2026-04,Sales,Claude for Work,Active,20,13,221,10.4
+LOG_1313,EMP_1261,2026-04,R&D,ChatGPT Enterprise,Active,25,9,442,21.8
+LOG_1199,EMP_1266,2026-04,Finance,MS Copilot,Provisioned (Inactive),30,0,7,0.0
+LOG_0131,EMP_1267,2026-04,Finance,Claude for Work,Suspended,20,0,0,0.0
+LOG_0984,EMP_1268,2026-04,IT,Claude for Work,Active,20,10,333,18.0
+LOG_1791,EMP_1268,2026-04,R&D,Claude for Work,Active,20,5,340,16.6
+LOG_0746,EMP_1270,2026-04,IT,Claude for Work,Active,20,10,256,13.5
+LOG_1980,EMP_1274,2026-04,Sales,ChatGPT Enterprise,Active,25,10,229,11.1
+LOG_0045,EMP_1275,2026-04,Sales,Claude for Work,Provisioned (Inactive),20,1,6,0.0
+LOG_1296,EMP_1275,2026-04,R&D,ChatGPT Enterprise,Active,25,19,428,20.4
+LOG_1418,EMP_1275,2026-04,HR,Claude for Work,Active,20,21,471,23.4
+LOG_1621,EMP_1281,2026-04,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,2,0.0
+LOG_1885,EMP_1281,2026-04,HR,MS Copilot,Active,30,5,472,25.3
+LOG_0588,EMP_1287,2026-04,Marketing,Claude for Work,Suspended,20,0,0,0.0
+LOG_0265,EMP_1288,2026-04,Finance,ChatGPT Enterprise,Active,25,17,275,13.3
+LOG_1161,EMP_1288,2026-04,R&D,ChatGPT Enterprise,Active,25,11,145,8.3
+LOG_0208,EMP_1291,2026-04,HR,MS Copilot,Active,30,17,264,13.5
+LOG_0432,EMP_1296,2026-04,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,0,0.0
+LOG_1112,EMP_1296,2026-04,Finance,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_1760,EMP_1297,2026-04,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_0844,EMP_1300,2026-04,Operations,Claude for Work,Active,20,17,371,19.3
+LOG_0373,EMP_1301,2026-04,Finance,ChatGPT Enterprise,Active,25,11,400,21.6
+LOG_1288,EMP_1302,2026-04,HR,ChatGPT Enterprise,Active,25,21,374,20.7
+LOG_0672,EMP_1304,2026-04,HR,MS Copilot,Active,30,7,55,3.1
+LOG_0356,EMP_1305,2026-04,Operations,ChatGPT Enterprise,Active,25,20,318,17.2
+LOG_1397,EMP_1307,2026-04,Marketing,Claude for Work,Active,20,17,186,8.5
+LOG_1625,EMP_1307,2026-04,R&D,Claude for Work,Active,20,13,77,4.8
+LOG_1814,EMP_1310,2026-04,Marketing,ChatGPT Enterprise,Active,25,13,155,8.4
+LOG_1918,EMP_1310,2026-04,Sales,Claude for Work,Active,20,11,270,13.3
+LOG_0415,EMP_1311,2026-04,Sales,MS Copilot,Suspended,30,0,0,0.0
+LOG_1677,EMP_1311,2026-04,R&D,MS Copilot,Provisioned (Inactive),30,1,2,0.0
+LOG_1729,EMP_1311,2026-04,Operations,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_0309,EMP_1312,2026-04,IT,ChatGPT Enterprise,Active,25,5,251,13.9
+LOG_1974,EMP_1315,2026-04,IT,MS Copilot,Active,30,5,368,18.8
+LOG_0218,EMP_1317,2026-04,Finance,Claude for Work,Active,20,9,231,11.2
+LOG_0351,EMP_1322,2026-04,R&D,MS Copilot,Active,30,15,463,23.6
+LOG_1325,EMP_1323,2026-04,R&D,ChatGPT Enterprise,Active,25,6,119,5.5
+LOG_1928,EMP_1323,2026-04,IT,ChatGPT Enterprise,Active,25,14,188,8.7
+LOG_0570,EMP_1324,2026-04,HR,ChatGPT Enterprise,Active,25,21,474,24.0
+LOG_1423,EMP_1324,2026-04,Sales,ChatGPT Enterprise,Active,25,17,262,13.4
+LOG_0662,EMP_1325,2026-04,HR,Claude for Work,Active,20,15,192,10.3
+LOG_1239,EMP_1326,2026-04,HR,Claude for Work,Active,20,7,304,16.1
+LOG_1887,EMP_1326,2026-04,Marketing,Claude for Work,Active,20,16,84,3.8
+LOG_1123,EMP_1328,2026-04,Marketing,MS Copilot,Active,30,18,496,25.9
+LOG_1689,EMP_1330,2026-04,IT,ChatGPT Enterprise,Active,25,9,120,7.1
+LOG_0687,EMP_1331,2026-04,Operations,MS Copilot,Active,30,6,178,8.0
+LOG_1103,EMP_1332,2026-04,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,0,8,0.0
+LOG_1603,EMP_1333,2026-04,Finance,ChatGPT Enterprise,Active,25,11,448,24.0
+LOG_0212,EMP_1335,2026-04,Marketing,Claude for Work,Active,20,12,462,22.3
+LOG_0608,EMP_1336,2026-04,IT,MS Copilot,Provisioned (Inactive),30,0,7,0.0
+LOG_1271,EMP_1336,2026-04,Operations,MS Copilot,Active,30,14,91,4.5
+LOG_0116,EMP_1338,2026-04,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_1180,EMP_1338,2026-04,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_0693,EMP_1339,2026-04,R&D,MS Copilot,Suspended,30,0,0,0.0
+LOG_1349,EMP_1340,2026-04,Sales,ChatGPT Enterprise,Active,25,19,400,21.9
+LOG_1077,EMP_1343,2026-04,Marketing,ChatGPT Enterprise,Active,25,12,134,8.7
+LOG_0601,EMP_1345,2026-04,IT,Claude for Work,Provisioned (Inactive),20,1,1,0.0
+LOG_0991,EMP_1345,2026-04,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,4,0.0
+LOG_1446,EMP_1345,2026-04,HR,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_0287,EMP_1346,2026-04,R&D,ChatGPT Enterprise,Active,25,13,273,15.2
+LOG_0952,EMP_1346,2026-04,R&D,MS Copilot,Active,30,6,286,15.0
+LOG_1383,EMP_1346,2026-04,Sales,MS Copilot,Active,30,21,385,19.8
+LOG_0689,EMP_1347,2026-04,IT,MS Copilot,Active,30,17,165,8.4
+LOG_0471,EMP_1349,2026-04,Sales,ChatGPT Enterprise,Active,25,10,166,9.7
+LOG_1389,EMP_1351,2026-04,Sales,ChatGPT Enterprise,Active,25,15,386,21.2
+LOG_1324,EMP_1352,2026-04,IT,Claude for Work,Active,20,6,116,5.0
+LOG_1252,EMP_1353,2026-04,R&D,Claude for Work,Active,20,14,445,24.1
+LOG_0461,EMP_1360,2026-04,R&D,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_1018,EMP_1360,2026-04,R&D,ChatGPT Enterprise,Active,25,10,418,21.7
+LOG_1960,EMP_1360,2026-04,Sales,MS Copilot,Active,30,19,138,6.6
+LOG_0160,EMP_1361,2026-04,IT,ChatGPT Enterprise,Active,25,7,282,14.6
+LOG_0571,EMP_1364,2026-04,R&D,Claude for Work,Active,20,17,406,19.7
+LOG_1415,EMP_1364,2026-04,Sales,ChatGPT Enterprise,Active,25,9,71,4.8
+LOG_0455,EMP_1367,2026-04,HR,ChatGPT Enterprise,Active,25,16,327,17.0
+LOG_0882,EMP_1369,2026-04,Operations,ChatGPT Enterprise,Active,25,18,377,18.5
+LOG_1862,EMP_1370,2026-04,Sales,Claude for Work,Active,20,5,345,16.6
+LOG_1392,EMP_1373,2026-04,Marketing,MS Copilot,Active,30,8,131,6.9
+LOG_0119,EMP_1376,2026-04,HR,MS Copilot,Active,30,18,192,10.0
+LOG_0768,EMP_1376,2026-04,HR,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_0913,EMP_1378,2026-04,Sales,ChatGPT Enterprise,Active,25,18,485,25.5
+LOG_0975,EMP_1378,2026-04,Operations,MS Copilot,Suspended,30,0,0,0.0
+LOG_1119,EMP_1378,2026-04,Sales,Claude for Work,Active,20,5,268,13.1
+LOG_1962,EMP_1378,2026-04,Sales,Claude for Work,Active,20,8,119,6.2
+LOG_1312,EMP_1380,2026-04,IT,ChatGPT Enterprise,Active,25,8,187,9.2
+LOG_0171,EMP_1383,2026-04,Sales,ChatGPT Enterprise,Active,25,10,342,17.6
+LOG_0379,EMP_1383,2026-04,R&D,ChatGPT Enterprise,Active,25,9,117,5.7
+LOG_0079,EMP_1386,2026-04,R&D,MS Copilot,Suspended,30,0,0,0.0
+LOG_0409,EMP_1387,2026-04,R&D,ChatGPT Enterprise,Active,25,5,159,9.6
+LOG_1669,EMP_1388,2026-04,Sales,Claude for Work,Active,20,16,473,22.9
+LOG_0660,EMP_1389,2026-04,R&D,ChatGPT Enterprise,Active,25,17,128,5.6
+LOG_0355,EMP_1391,2026-04,IT,MS Copilot,Active,30,6,241,11.2
+LOG_1773,EMP_1391,2026-04,IT,MS Copilot,Active,30,20,385,21.2
+LOG_1068,EMP_1395,2026-04,HR,Claude for Work,Active,20,16,163,9.0
+LOG_0926,EMP_1396,2026-04,R&D,Claude for Work,Active,20,21,215,11.2
+LOG_1712,EMP_1399,2026-04,IT,MS Copilot,Active,30,10,153,7.6
+LOG_0294,EMP_1400,2026-04,Sales,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_1221,EMP_1400,2026-04,IT,ChatGPT Enterprise,Active,25,10,390,19.3
+LOG_1195,EMP_1401,2026-04,IT,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_1746,EMP_1401,2026-04,IT,Claude for Work,Active,20,9,271,14.6
+LOG_0800,EMP_1405,2026-04,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_0750,EMP_1406,2026-04,IT,ChatGPT Enterprise,Active,25,17,333,17.5
+LOG_1343,EMP_1406,2026-04,R&D,MS Copilot,Active,30,6,259,12.1
+LOG_0257,EMP_1409,2026-04,Sales,Claude for Work,Active,20,7,428,23.4
+LOG_1014,EMP_1410,2026-04,R&D,ChatGPT Enterprise,Active,25,12,347,17.9
+LOG_1452,EMP_1411,2026-04,Finance,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_0293,EMP_1412,2026-04,Sales,Claude for Work,Active,20,8,148,7.8
+LOG_1720,EMP_1412,2026-04,HR,ChatGPT Enterprise,Active,25,11,291,14.9
+LOG_0395,EMP_1416,2026-04,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0236,EMP_1417,2026-04,R&D,ChatGPT Enterprise,Active,25,8,162,9.3
+LOG_1578,EMP_1417,2026-04,IT,Claude for Work,Active,20,14,141,8.3
+LOG_1743,EMP_1417,2026-04,Operations,Claude for Work,Active,20,20,466,23.6
+LOG_0520,EMP_1421,2026-04,Finance,MS Copilot,Active,30,6,180,10.6
+LOG_0791,EMP_1421,2026-04,HR,ChatGPT Enterprise,Active,25,21,56,4.1
+LOG_1315,EMP_1421,2026-04,Finance,ChatGPT Enterprise,Active,25,12,225,11.2
+LOG_1316,EMP_1421,2026-04,R&D,ChatGPT Enterprise,Active,25,12,373,19.9
+LOG_0108,EMP_1428,2026-04,Sales,Claude for Work,Active,20,14,442,23.6
+LOG_1549,EMP_1433,2026-04,Finance,MS Copilot,Active,30,6,279,14.7
+LOG_0223,EMP_1435,2026-04,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0153,EMP_1436,2026-04,IT,Claude for Work,Suspended,20,0,0,0.0
+LOG_0055,EMP_1440,2026-04,Sales,ChatGPT Enterprise,Active,25,18,326,15.8
+LOG_1927,EMP_1440,2026-04,IT,Claude for Work,Suspended,20,0,0,0.0
+LOG_0488,EMP_1442,2026-04,HR,MS Copilot,Active,30,15,490,24.5
+LOG_1950,EMP_1442,2026-04,Operations,Claude for Work,Active,20,12,284,15.6
+LOG_0343,EMP_1444,2026-04,R&D,MS Copilot,Active,30,9,69,2.6
+LOG_0470,EMP_1445,2026-04,R&D,MS Copilot,Provisioned (Inactive),30,0,2,0.0
+LOG_0502,EMP_1448,2026-04,R&D,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_1073,EMP_1450,2026-04,Marketing,Claude for Work,Active,20,21,86,5.4
+LOG_1647,EMP_1451,2026-04,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_0170,EMP_1452,2026-04,Operations,ChatGPT Enterprise,Active,25,5,69,3.2
+LOG_1273,EMP_1452,2026-04,Marketing,Claude for Work,Active,20,5,141,8.9
+LOG_1534,EMP_1452,2026-04,Sales,MS Copilot,Active,30,21,179,9.4
+LOG_0022,EMP_1453,2026-04,Finance,Claude for Work,Active,20,5,97,5.0
+LOG_0537,EMP_1461,2026-04,Sales,ChatGPT Enterprise,Active,25,21,335,15.9
+LOG_1198,EMP_1463,2026-04,R&D,MS Copilot,Active,30,20,429,22.7
+LOG_1008,EMP_1469,2026-04,HR,MS Copilot,Active,30,19,178,9.1
+LOG_1156,EMP_1470,2026-04,Sales,MS Copilot,Provisioned (Inactive),30,1,4,0.0
+LOG_1989,EMP_1470,2026-04,Finance,Claude for Work,Active,20,18,252,11.8
+LOG_0950,EMP_1478,2026-04,Sales,ChatGPT Enterprise,Active,25,18,274,14.0
+LOG_1871,EMP_1478,2026-04,IT,MS Copilot,Suspended,30,0,0,0.0
+LOG_0904,EMP_1480,2026-04,R&D,ChatGPT Enterprise,Provisioned (Inactive),25,1,8,0.0
+LOG_1514,EMP_1480,2026-04,Marketing,Claude for Work,Active,20,12,337,18.5
+LOG_0515,EMP_1481,2026-04,Operations,ChatGPT Enterprise,Active,25,17,211,10.0
+LOG_1937,EMP_1482,2026-04,Sales,Claude for Work,Active,20,19,82,3.4
+LOG_0072,EMP_1484,2026-04,R&D,MS Copilot,Active,30,9,313,17.0
+LOG_0353,EMP_1485,2026-04,Sales,MS Copilot,Provisioned (Inactive),30,1,3,0.0
+LOG_1216,EMP_1485,2026-04,Marketing,ChatGPT Enterprise,Provisioned (Inactive),25,1,1,0.0
+LOG_0332,EMP_1486,2026-04,Sales,Claude for Work,Active,20,18,51,2.1
+LOG_0389,EMP_1486,2026-04,R&D,Claude for Work,Active,20,17,98,6.4
+LOG_0067,EMP_1488,2026-04,Finance,MS Copilot,Active,30,5,442,23.2
+LOG_0674,EMP_1488,2026-04,Marketing,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_1910,EMP_1489,2026-04,Sales,Claude for Work,Active,20,12,191,10.7
+LOG_0283,EMP_1493,2026-04,Sales,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_0563,EMP_1493,2026-04,IT,ChatGPT Enterprise,Active,25,17,480,23.2
+LOG_1282,EMP_1494,2026-04,Finance,ChatGPT Enterprise,Active,25,17,436,23.3
+LOG_0542,EMP_1497,2026-04,Sales,Claude for Work,Active,20,18,99,5.7
+LOG_0610,EMP_1497,2026-04,IT,Claude for Work,Provisioned (Inactive),20,0,6,0.0
+LOG_1467,EMP_1497,2026-04,Marketing,ChatGPT Enterprise,Active,25,7,152,7.6
+LOG_0600,EMP_1498,2026-04,IT,ChatGPT Enterprise,Active,25,15,241,12.5
+LOG_0335,EMP_1500,2026-04,Operations,Claude for Work,Active,20,9,310,15.5
+LOG_1040,EMP_1500,2026-04,Sales,MS Copilot,Active,30,17,439,23.1
+LOG_1155,EMP_1500,2026-04,Marketing,ChatGPT Enterprise,Active,25,16,340,18.3
+LOG_1986,EMP_1004,2026-05,R&D,Claude for Work,Active,20,20,473,23.2
+LOG_1883,EMP_1009,2026-05,R&D,Claude for Work,Active,20,16,204,9.3
+LOG_0253,EMP_1010,2026-05,Sales,Claude for Work,Active,20,12,232,11.8
+LOG_0276,EMP_1020,2026-05,IT,MS Copilot,Active,30,21,163,8.6
+LOG_0496,EMP_1020,2026-05,Sales,Claude for Work,Active,20,21,147,6.6
+LOG_1125,EMP_1024,2026-05,R&D,MS Copilot,Provisioned (Inactive),30,0,7,0.0
+LOG_1595,EMP_1034,2026-05,Sales,MS Copilot,Active,30,12,100,4.9
+LOG_1229,EMP_1035,2026-05,Operations,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0032,EMP_1036,2026-05,R&D,Claude for Work,Active,20,17,282,14.0
+LOG_0658,EMP_1038,2026-05,Finance,MS Copilot,Active,30,15,313,17.0
+LOG_1088,EMP_1040,2026-05,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,0,1,0.0
+LOG_0364,EMP_1041,2026-05,HR,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1371,EMP_1048,2026-05,Sales,MS Copilot,Active,30,15,242,13.4
+LOG_1640,EMP_1049,2026-05,Operations,Claude for Work,Active,20,15,194,10.3
+LOG_0100,EMP_1050,2026-05,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_0531,EMP_1050,2026-05,Sales,ChatGPT Enterprise,Active,25,18,87,4.0
+LOG_1685,EMP_1050,2026-05,R&D,Claude for Work,Active,20,12,321,16.2
+LOG_0169,EMP_1052,2026-05,HR,MS Copilot,Provisioned (Inactive),30,0,5,0.0
+LOG_0398,EMP_1053,2026-05,R&D,ChatGPT Enterprise,Active,25,10,455,22.0
+LOG_0178,EMP_1055,2026-05,IT,MS Copilot,Provisioned (Inactive),30,1,8,0.0
+LOG_1264,EMP_1055,2026-05,HR,ChatGPT Enterprise,Provisioned (Inactive),25,0,5,0.0
+LOG_0918,EMP_1056,2026-05,Sales,ChatGPT Enterprise,Active,25,9,105,4.5
+LOG_0929,EMP_1056,2026-05,R&D,Claude for Work,Active,20,10,246,14.1
+LOG_0575,EMP_1058,2026-05,HR,MS Copilot,Active,30,13,112,4.9
+LOG_0589,EMP_1062,2026-05,HR,ChatGPT Enterprise,Active,25,17,391,19.3
+LOG_1931,EMP_1067,2026-05,R&D,ChatGPT Enterprise,Active,25,12,499,26.4
+LOG_1289,EMP_1068,2026-05,R&D,MS Copilot,Active,30,21,88,4.6
+LOG_1738,EMP_1071,2026-05,R&D,ChatGPT Enterprise,Active,25,11,72,3.4
+LOG_1292,EMP_1072,2026-05,IT,ChatGPT Enterprise,Active,25,16,259,13.1
+LOG_0803,EMP_1081,2026-05,R&D,Claude for Work,Active,20,12,108,6.5
+LOG_1410,EMP_1088,2026-05,Operations,Claude for Work,Provisioned (Inactive),20,0,2,0.0
+LOG_1718,EMP_1088,2026-05,R&D,MS Copilot,Active,30,17,366,18.8
+LOG_0676,EMP_1096,2026-05,Operations,Claude for Work,Active,20,15,406,20.6
+LOG_0780,EMP_1097,2026-05,R&D,MS Copilot,Active,30,13,334,17.1
+LOG_0198,EMP_1100,2026-05,Operations,Claude for Work,Active,20,9,454,22.2
+LOG_1701,EMP_1101,2026-05,Operations,ChatGPT Enterprise,Active,25,20,338,17.3
+LOG_0080,EMP_1102,2026-05,Marketing,Claude for Work,Active,20,7,125,6.9
+LOG_0932,EMP_1104,2026-05,Finance,ChatGPT Enterprise,Active,25,16,424,21.7
+LOG_1100,EMP_1104,2026-05,Sales,Claude for Work,Active,20,17,317,15.9
+LOG_1714,EMP_1105,2026-05,Sales,MS Copilot,Active,30,11,107,6.3
+LOG_0214,EMP_1109,2026-05,Sales,ChatGPT Enterprise,Active,25,11,398,20.1
+LOG_1896,EMP_1113,2026-05,Sales,MS Copilot,Active,30,10,269,15.4
+LOG_1146,EMP_1115,2026-05,Marketing,MS Copilot,Provisioned (Inactive),30,0,3,0.0
+LOG_1680,EMP_1121,2026-05,Operations,ChatGPT Enterprise,Provisioned (Inactive),25,1,6,0.0
+LOG_0438,EMP_1122,2026-05,IT,MS Copilot,Provisioned (Inactive),30,1,9,0.0
+LOG_0957,EMP_1131,2026-05,R&D,ChatGPT Enterprise,Active,25,15,321,16.8
+LOG_0960,EMP_1139,2026-05,IT,Claude for Work,Active,20,19,121,7.8
+LOG_0370,EMP_1144,2026-05,Operations,ChatGPT Enterprise,Active,25,6,383,19.6
+LOG_1331,EMP_1149,2026-05,R&D,ChatGPT Enterprise,Active,25,14,128,5.8
+LOG_1580,EMP_1150,2026-05,Sales,Claude for Work,Active,20,21,488,23.4
+LOG_0794,EMP_1151,2026-05,R&D,ChatGPT Enterprise,Active,25,20,74,4.9
+LOG_1734,EMP_1152,2026-05,IT,Claude for Work,Active,20,5,238,13.3
+LOG_0135,EMP_1153,2026-05,Sales,Claude for Work,Active,20,11,203,10.6
+LOG_1506,EMP_1153,2026-05,HR,MS Copilot,Active,30,20,76,2.9
+LOG_0144,EMP_1154,2026-05,HR,Claude for Work,Suspended,20,0,0,0.0
+LOG_0521,EMP_1154,2026-05,HR,ChatGPT Enterprise,Active,25,5,212,10.0
+LOG_1363,EMP_1154,2026-05,R&D,MS Copilot,Active,30,10,102,6.4
+LOG_0220,EMP_1158,2026-05,Sales,MS Copilot,Active,30,20,430,23.1
+LOG_0037,EMP_1166,2026-05,Sales,MS Copilot,Active,30,6,269,12.6
+LOG_0782,EMP_1169,2026-05,Sales,MS Copilot,Active,30,6,183,10.5
+LOG_0739,EMP_1171,2026-05,Sales,MS Copilot,Active,30,21,371,20.5
+LOG_1117,EMP_1172,2026-05,Finance,Claude for Work,Active,20,11,442,24.1
+LOG_1641,EMP_1176,2026-05,Sales,MS Copilot,Active,30,14,148,8.0
+LOG_1987,EMP_1177,2026-05,Sales,MS Copilot,Active,30,16,225,10.4
+LOG_1553,EMP_1183,2026-05,IT,Claude for Work,Active,20,20,487,24.2
+LOG_1747,EMP_1183,2026-05,Finance,ChatGPT Enterprise,Active,25,8,206,10.6
+LOG_1002,EMP_1184,2026-05,Sales,ChatGPT Enterprise,Active,25,18,487,23.6
+LOG_1894,EMP_1186,2026-05,R&D,Claude for Work,Active,20,6,283,14.4
+LOG_1961,EMP_1188,2026-05,IT,Claude for Work,Active,20,20,337,18.2
+LOG_0296,EMP_1189,2026-05,Sales,ChatGPT Enterprise,Provisioned (Inactive),25,1,7,0.0
+LOG_0082,EMP_1191,2026-05,Sales,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_1200,EMP_1194,2026-05,Marketing,MS Copilot,Suspended,30,0,0,0.0
+LOG_0226,EMP_1196,2026-05,Finance,Claude for Work,Provisioned (Inactive),20,0,1,0.0
+LOG_1339,EMP_1201,2026-05,Marketing,MS Copilot,Active,30,15,146,9.3
+LOG_1570,EMP_1202,2026-05,Finance,Claude for Work,Active,20,15,208,12.0
+LOG_0451,EMP_1203,2026-05,Marketing,Claude for Work,Active,20,16,273,13.2
+LOG_1678,EMP_1205,2026-05,HR,Claude for Work,Provisioned (Inactive),20,1,4,0.0
+LOG_0382,EMP_1206,2026-05,Finance,ChatGPT Enterprise,Active,25,21,199,9.0
+LOG_0867,EMP_1207,2026-05,Finance,MS Copilot,Active,30,17,257,13.8
+LOG_0203,EMP_1209,2026-05,R&D,ChatGPT Enterprise,Active,25,21,177,8.5
+LOG_1715,EMP_1209,2026-05,HR,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_1453,EMP_1214,2026-05,Sales,Claude for Work,Active,20,12,433,22.5
+LOG_0097,EMP_1220,2026-05,Operations,MS Copilot,Provisioned (Inactive),30,0,6,0.0
+LOG_1138,EMP_1220,2026-05,Marketing,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_1853,EMP_1224,2026-05,R&D,Claude for Work,Active,20,10,345,18.8
+LOG_1518,EMP_1227,2026-05,R&D,MS Copilot,Active,30,6,351,16.6
+LOG_1261,EMP_1231,2026-05,IT,ChatGPT Enterprise,Active,25,19,464,24.5
+LOG_0328,EMP_1232,2026-05,R&D,ChatGPT Enterprise,Active,25,19,467,24.7
+LOG_0742,EMP_1240,2026-05,R&D,MS Copilot,Active,30,20,51,2.4
+LOG_1828,EMP_1252,2026-05,Sales,Claude for Work,Active,20,15,385,20.1
+LOG_1230,EMP_1255,2026-05,Finance,ChatGPT Enterprise,Active,25,12,138,6.8
+LOG_1813,EMP_1266,2026-05,R&D,MS Copilot,Active,30,14,61,4.3
+LOG_0145,EMP_1270,2026-05,HR,Claude for Work,Active,20,15,92,4.3
+LOG_0234,EMP_1271,2026-05,R&D,ChatGPT Enterprise,Active,25,18,113,5.7
+LOG_0010,EMP_1279,2026-05,Sales,Claude for Work,Active,20,19,493,24.0
+LOG_0477,EMP_1279,2026-05,R&D,ChatGPT Enterprise,Active,25,14,99,4.4
+LOG_1013,EMP_1281,2026-05,Marketing,ChatGPT Enterprise,Active,25,19,486,25.7
+LOG_0036,EMP_1285,2026-05,R&D,Claude for Work,Active,20,21,150,7.4
+LOG_1094,EMP_1286,2026-05,IT,Claude for Work,Active,20,13,64,3.4
+LOG_1951,EMP_1287,2026-05,IT,MS Copilot,Active,30,8,371,19.4
+LOG_0974,EMP_1293,2026-05,R&D,MS Copilot,Active,30,14,186,8.8
+LOG_1249,EMP_1294,2026-05,Sales,Claude for Work,Active,20,17,417,22.3
+LOG_1908,EMP_1301,2026-05,Marketing,Claude for Work,Active,20,17,284,15.1
+LOG_0625,EMP_1303,2026-05,Finance,Claude for Work,Provisioned (Inactive),20,1,3,0.0
+LOG_0686,EMP_1306,2026-05,R&D,ChatGPT Enterprise,Active,25,16,190,8.5
+LOG_1501,EMP_1308,2026-05,IT,Claude for Work,Provisioned (Inactive),20,0,9,0.0
+LOG_0901,EMP_1312,2026-05,R&D,Claude for Work,Provisioned (Inactive),20,1,2,0.0
+LOG_1652,EMP_1317,2026-05,IT,Claude for Work,Active,20,14,403,19.4
+LOG_0857,EMP_1319,2026-05,R&D,MS Copilot,Active,30,14,88,4.5
+LOG_1665,EMP_1319,2026-05,HR,MS Copilot,Active,30,12,269,14.3
+LOG_0767,EMP_1321,2026-05,HR,Claude for Work,Active,20,19,141,7.3
+LOG_0920,EMP_1322,2026-05,Sales,Claude for Work,Active,20,16,381,20.7
+LOG_1220,EMP_1324,2026-05,Sales,Claude for Work,Active,20,10,457,22.8
+LOG_0829,EMP_1326,2026-05,IT,Claude for Work,Active,20,10,464,24.5
+LOG_1592,EMP_1327,2026-05,Sales,Claude for Work,Active,20,10,405,22.1
+LOG_0942,EMP_1329,2026-05,HR,Claude for Work,Active,20,11,109,5.8
+LOG_1424,EMP_1329,2026-05,Marketing,Claude for Work,Active,20,19,101,5.3
+LOG_1244,EMP_1331,2026-05,R&D,Claude for Work,Suspended,20,0,0,0.0
+LOG_1840,EMP_1331,2026-05,Operations,MS Copilot,Provisioned (Inactive),30,1,0,0.0
+LOG_0695,EMP_1339,2026-05,Marketing,Claude for Work,Active,20,7,125,7.5
+LOG_1241,EMP_1340,2026-05,Operations,MS Copilot,Suspended,30,0,0,0.0
+LOG_1889,EMP_1343,2026-05,Finance,MS Copilot,Active,30,19,50,2.1
+LOG_0891,EMP_1344,2026-05,R&D,Claude for Work,Active,20,17,490,24.1
+LOG_1868,EMP_1346,2026-05,Sales,ChatGPT Enterprise,Active,25,13,499,24.5
+LOG_0261,EMP_1347,2026-05,Sales,ChatGPT Enterprise,Active,25,8,195,9.5
+LOG_0494,EMP_1348,2026-05,R&D,Claude for Work,Active,20,11,135,7.4
+LOG_0228,EMP_1352,2026-05,R&D,MS Copilot,Active,30,15,53,2.0
+LOG_1865,EMP_1358,2026-05,Sales,Claude for Work,Suspended,20,0,0,0.0
+LOG_0948,EMP_1360,2026-05,Marketing,MS Copilot,Active,30,10,340,18.8
+LOG_1287,EMP_1361,2026-05,IT,MS Copilot,Active,30,13,66,2.4
+LOG_0320,EMP_1364,2026-05,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0197,EMP_1368,2026-05,Sales,Claude for Work,Active,20,18,345,18.8
+LOG_0716,EMP_1368,2026-05,Sales,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0056,EMP_1369,2026-05,R&D,MS Copilot,Active,30,7,450,22.4
+LOG_0508,EMP_1370,2026-05,Marketing,MS Copilot,Active,30,12,104,6.1
+LOG_0004,EMP_1379,2026-05,Marketing,MS Copilot,Active,30,6,393,21.1
+LOG_1430,EMP_1379,2026-05,Sales,ChatGPT Enterprise,Active,25,9,222,11.3
+LOG_0207,EMP_1383,2026-05,IT,ChatGPT Enterprise,Provisioned (Inactive),25,0,7,0.0
+LOG_0513,EMP_1383,2026-05,Finance,ChatGPT Enterprise,Active,25,10,415,20.0
+LOG_1319,EMP_1384,2026-05,Marketing,Claude for Work,Active,20,15,71,3.5
+LOG_1016,EMP_1386,2026-05,IT,MS Copilot,Provisioned (Inactive),30,0,6,0.0
+LOG_1369,EMP_1386,2026-05,Operations,Claude for Work,Suspended,20,0,0,0.0
+LOG_1357,EMP_1390,2026-05,Sales,ChatGPT Enterprise,Active,25,20,215,10.4
+LOG_0713,EMP_1394,2026-05,Marketing,MS Copilot,Active,30,15,59,3.4
+LOG_0941,EMP_1395,2026-05,R&D,ChatGPT Enterprise,Active,25,20,335,18.0
+LOG_0805,EMP_1400,2026-05,Operations,Claude for Work,Active,20,6,111,7.1
+LOG_0922,EMP_1400,2026-05,R&D,ChatGPT Enterprise,Active,25,16,434,22.1
+LOG_1154,EMP_1401,2026-05,R&D,ChatGPT Enterprise,Active,25,19,159,9.7
+LOG_1946,EMP_1401,2026-05,Sales,MS Copilot,Active,30,20,356,19.7
+LOG_0468,EMP_1405,2026-05,Finance,Claude for Work,Active,20,7,265,12.6
+LOG_1800,EMP_1405,2026-05,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0636,EMP_1412,2026-05,Marketing,Claude for Work,Active,20,15,62,2.6
+LOG_1031,EMP_1413,2026-05,IT,ChatGPT Enterprise,Active,25,5,50,2.0
+LOG_1277,EMP_1414,2026-05,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,9,0.0
+LOG_1333,EMP_1417,2026-05,IT,Claude for Work,Active,20,6,399,21.0
+LOG_0146,EMP_1418,2026-05,Sales,MS Copilot,Active,30,20,144,7.4
+LOG_0390,EMP_1420,2026-05,IT,MS Copilot,Active,30,12,279,14.7
+LOG_1147,EMP_1423,2026-05,Finance,ChatGPT Enterprise,Active,25,18,58,1.9
+LOG_0603,EMP_1424,2026-05,HR,Claude for Work,Suspended,20,0,0,0.0
+LOG_0290,EMP_1425,2026-05,IT,Claude for Work,Active,20,18,241,13.1
+LOG_1489,EMP_1425,2026-05,HR,ChatGPT Enterprise,Active,25,18,477,23.6
+LOG_0420,EMP_1426,2026-05,Marketing,MS Copilot,Provisioned (Inactive),30,0,2,0.0
+LOG_0388,EMP_1428,2026-05,IT,MS Copilot,Active,30,13,185,9.4
+LOG_1805,EMP_1428,2026-05,Sales,MS Copilot,Active,30,17,436,21.1
+LOG_0201,EMP_1434,2026-05,Finance,ChatGPT Enterprise,Active,25,13,340,17.2
+LOG_1847,EMP_1435,2026-05,IT,ChatGPT Enterprise,Active,25,9,118,6.4
+LOG_0453,EMP_1439,2026-05,Operations,ChatGPT Enterprise,Active,25,6,78,5.0
+LOG_1148,EMP_1439,2026-05,R&D,MS Copilot,Active,30,10,177,10.6
+LOG_0126,EMP_1441,2026-05,IT,MS Copilot,Provisioned (Inactive),30,1,7,0.0
+LOG_0176,EMP_1442,2026-05,Finance,ChatGPT Enterprise,Active,25,18,422,22.3
+LOG_1646,EMP_1443,2026-05,Finance,Claude for Work,Provisioned (Inactive),20,1,5,0.0
+LOG_0406,EMP_1445,2026-05,Sales,MS Copilot,Active,30,18,122,6.1
+LOG_1061,EMP_1446,2026-05,HR,Claude for Work,Provisioned (Inactive),20,0,0,0.0
+LOG_1045,EMP_1447,2026-05,Sales,Claude for Work,Active,20,11,220,11.4
+LOG_1749,EMP_1448,2026-05,R&D,MS Copilot,Active,30,19,267,14.5
+LOG_0576,EMP_1449,2026-05,Finance,Claude for Work,Active,20,8,429,22.5
+LOG_1472,EMP_1449,2026-05,Operations,Claude for Work,Active,20,18,451,24.3
+LOG_0315,EMP_1450,2026-05,Operations,Claude for Work,Active,20,13,419,22.8
+LOG_0057,EMP_1453,2026-05,HR,MS Copilot,Active,30,18,207,12.3
+LOG_1925,EMP_1453,2026-05,HR,Claude for Work,Provisioned (Inactive),20,0,8,0.0
+LOG_1991,EMP_1453,2026-05,R&D,MS Copilot,Active,30,5,467,23.4
+LOG_1576,EMP_1455,2026-05,Marketing,Claude for Work,Active,20,10,162,8.8
+LOG_1168,EMP_1459,2026-05,Marketing,ChatGPT Enterprise,Active,25,6,146,9.1
+LOG_0700,EMP_1467,2026-05,R&D,Claude for Work,Active,20,7,470,23.9
+LOG_0821,EMP_1469,2026-05,Marketing,ChatGPT Enterprise,Active,25,12,306,15.7
+LOG_0458,EMP_1471,2026-05,R&D,Claude for Work,Active,20,5,437,21.1
+LOG_0583,EMP_1472,2026-05,HR,MS Copilot,Active,30,18,412,20.8
+LOG_1160,EMP_1473,2026-05,Sales,MS Copilot,Active,30,19,211,10.7
+LOG_1297,EMP_1476,2026-05,IT,Claude for Work,Active,20,20,479,23.2
+LOG_1824,EMP_1477,2026-05,HR,MS Copilot,Provisioned (Inactive),30,1,2,0.0
+LOG_1131,EMP_1478,2026-05,R&D,Claude for Work,Active,20,7,321,17.6
+LOG_0031,EMP_1479,2026-05,Finance,ChatGPT Enterprise,Active,25,11,239,11.3
+LOG_0342,EMP_1483,2026-05,IT,ChatGPT Enterprise,Provisioned (Inactive),25,1,3,0.0
+LOG_0528,EMP_1484,2026-05,IT,Claude for Work,Provisioned (Inactive),20,1,0,0.0
+LOG_1582,EMP_1485,2026-05,IT,MS Copilot,Active,30,9,309,15.5
+LOG_0115,EMP_1490,2026-05,R&D,ChatGPT Enterprise,Suspended,25,0,0,0.0
+LOG_0691,EMP_1493,2026-05,Finance,Claude for Work,Suspended,20,0,0,0.0
+LOG_1041,EMP_1493,2026-05,Sales,Claude for Work,Active,20,9,451,23.3
+LOG_1486,EMP_1493,2026-05,IT,ChatGPT Enterprise,Active,25,5,292,14.4
+LOG_1214,EMP_1498,2026-05,R&D,ChatGPT Enterprise,Active,25,8,59,4.4
+LOG_1932,EMP_1499,2026-05,R&D,Claude for Work,Active,20,14,251,12.3
